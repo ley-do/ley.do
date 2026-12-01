@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+from datetime import datetime
 import html
 import re
 import sys
@@ -76,6 +77,9 @@ def extract_notes(existing: str) -> list[str]:
         "notas de revisión",
         "notas editoriales",
     }
+    # La lista generada no forma parte de las notas. Sin este corte, una
+    # nota final arrastra los encapsulados antiguos y duplica la portada.
+    existing = existing.split('<div class="leydo-doclist">', 1)[0]
     notes = []
     for section in re.split(r"(?=^## )", existing, flags=re.M):
         first = section.splitlines()[0].strip().lower() if section.strip() else ""
@@ -159,22 +163,18 @@ def render_year(repo: Path, year: int, validated_packages: dict[int, dict], sour
     repo = Path(repo).resolve()
     items = load_items(validated_packages, source_records, year)
     
-    # Calcular rango de fechas
+    # Fecha del documento, no fecha de actualización del sitio ni de consulta.
     dates = []
-    for identity, metadata in validated_packages.items():
+    for metadata in validated_packages.values():
         date_str = normalize_date(metadata.get("fecha") or "")
-        if date_str and date_str != "—":
-            dates.append(date_str)
-    
-    date_range = ""
+        try:
+            dates.append(datetime.strptime(date_str, "%d/%m/%Y").date())
+        except ValueError:
+            continue
+    date_note = ""
     if dates:
-        dates_sorted = sorted(dates, key=lambda d: tuple(int(x) for x in d.split("/")[::-1]))
-        first_date = dates_sorted[0]
-        last_date = dates_sorted[-1]
-        if first_date == last_date:
-            date_range = f'<span class="leydo-year-chip">Actualizado al {esc(last_date)}</span>'
-        else:
-            date_range = f'<span class="leydo-year-chip">Actualizado del {esc(first_date)} al {esc(last_date)}</span>'
+        last_date = max(dates).strftime("%d/%m/%Y")
+        date_note = f'<span class="leydo-year-chip">Último documento fechado: {esc(last_date)}</span>'
     
     index_path = repo / f"docs/decretos/{year}/index.md"
     existing = index_path.read_text(encoding="utf-8") if index_path.exists() else ""
@@ -187,7 +187,7 @@ def render_year(repo: Path, year: int, validated_packages: dict[int, dict], sour
         "",
         f"Año **{year}**. Lista única: cada decreto aparece **una sola vez**. Pulse una fila para abrir el documento.",
         "",
-        f'<div class="leydo-year-summary"><span class="leydo-year-chip"><strong>{len(items)}</strong> decretos</span>{date_range}</div>',
+        f'<div class="leydo-year-summary"><span class="leydo-year-chip"><strong>{len(items)}</strong> decretos</span>{date_note}</div>',
         "</div>",
         "",
         '!!! warning "Aviso"',

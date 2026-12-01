@@ -57,6 +57,57 @@ def _read_pdf_evidence(pdf_path,number,year):
     return (*formal,f"{day:02d}/{month_number:02d}/{observed_year}","detectada")
 
 
+def _check_physical_page_mapping(pdf_path, markdown_content, metadata):
+    """Contrasta etiquetas y omisiones declaradas con las páginas físicas del PDF."""
+    transcribed = metadata.get("paginas_pdf_transcritas")
+    scanned_value = metadata.get("paginas_anexo_pdf_sin_texto")
+    if transcribed is None and scanned_value is None:
+        return []
+    if isinstance(scanned_value, dict):
+        first, last = scanned_value.get("desde"), scanned_value.get("hasta")
+        if (set(scanned_value) != {"desde", "hasta"} or type(first) is not int
+                or type(last) is not int or first < 1 or last < first):
+            return ["rango de anexo escaneado inválido"]
+        scanned = list(range(first, last + 1))
+    else:
+        scanned = scanned_value
+    if not isinstance(transcribed, list) or not isinstance(scanned, list):
+        return ["mapeo de páginas físicas incompleto"]
+    if (any(type(n) is not int or n < 1 for n in transcribed + scanned)
+            or transcribed != sorted(set(transcribed))
+            or scanned != sorted(set(scanned))
+            or set(transcribed) & set(scanned)):
+        return ["mapeo de páginas físicas inválido o duplicado"]
+    headings = list(re.finditer(r"(?m)^### Página (\d+) del PDF[ \t]*$", markdown_content))
+    actual = [int(match.group(1)) for match in headings]
+    if actual != transcribed:
+        return [f"páginas Markdown {actual} no coinciden con el mapeo declarado {transcribed}"]
+    warning = markdown_content.find('!!! warning "Anexo sin transcripción"')
+    text_heading = markdown_content.find("## Texto")
+    if scanned and not (0 <= warning < text_heading):
+        return ["falta aviso visible de anexo no transcrito antes del texto"]
+    try:
+        with fitz.open(pdf_path) as document:
+            if sorted(transcribed + scanned) != list(range(1, len(document) + 1)):
+                return ["el mapeo no cubre todas las páginas físicas del PDF"]
+            for number in scanned:
+                page = document[number - 1]
+                if len(page.get_text("text").strip()) >= 100 or not page.get_image_info():
+                    return [f"página {number} declarada escaneada sin evidencia"]
+            for index, number in enumerate(transcribed):
+                page_words = re.findall(r"\w+", document[number - 1].get_text("text").casefold())
+                end = headings[index + 1].start() if index + 1 < len(headings) else markdown_content.find("## Notas de revisión", headings[index].end())
+                section_words = re.findall(r"\w+", markdown_content[headings[index].end():end].casefold())
+                section = " ".join(section_words)
+                if len(page_words) < 15 or len(section_words) < 15:
+                    return [f"página física {number} sin texto documental verificable"]
+                if not any(" ".join(page_words[pos:pos + 7]) in section for pos in range(min(25, len(page_words) - 6))):
+                    return [f"contenido Markdown no corresponde a la página física {number}"]
+    except Exception as exc:
+        return [f"no se pudo verificar el mapeo de páginas: {exc}"]
+    return []
+
+
 def audit(repo,inventory_path,year):
     repo=Path(repo).resolve(); resolved=Path(inventory_path).resolve(); errors=[]; warnings=[]
     try: relative=resolved.relative_to(repo); inventory_path=_safe_repo_path(repo,relative,allowed_root=repo)
@@ -95,7 +146,7 @@ def audit(repo,inventory_path,year):
         missing=sorted(expected-actual); extra=sorted(actual-expected)
         if missing: errors.append(f"{label} faltantes: {missing}")
         if extra: errors.append(f"{label} huérfanos: {extra}")
-    date_discrepancies=[]; no_dado=[]; documented_unparseable=[]; no_formal=[]; formal_discrepancies=[]; neighbor_fragments=[]; ocr_pending=[]; hash_groups=defaultdict(list)
+    date_discrepancies=[]; no_dado=[]; documented_unparseable=[]; no_formal=[]; formal_discrepancies=[]; neighbor_fragments=[]; ocr_pending=[]; annex_pending=[]; hash_groups=defaultdict(list)
     for number in sorted(record_by_number):
         metadata_path=data_root/f"decreto-{number:03d}-{year}.json"
         try: metadata=json.loads(metadata_path.read_text(encoding="utf-8"))
@@ -110,6 +161,14 @@ def audit(repo,inventory_path,year):
             errors.append(f"Decreto {number}: Gaceta del JSON no coincide con la fuente reconciliada (JSON: {metadata_gaceta!r}; fuente: {source_gaceta!r})")
         pdf_path=pdf_root/f"decreto-{number:03d}-{year}.pdf"
         markdown_path=md_root/f"decreto-{number:03d}-{year}.md"
+        if "paginas_pdf_transcritas" in metadata or "paginas_anexo_pdf_sin_texto" in metadata:
+            try: markdown_content=markdown_path.read_text(encoding="utf-8")
+            except OSError as exc: errors.append(f"Decreto {number}: Markdown del mapeo físico inaccesible: {exc}")
+            else:
+                errors.extend(f"Decreto {number}: {message}" for message in _check_physical_page_mapping(pdf_path,markdown_content,metadata))
+            if metadata.get("paginas_anexo_pdf_sin_texto"):
+                annex_pending.append(number)
+                warnings.append(f"Decreto {number}: anexo escaneado presente en PDF oficial, pero pendiente de transcripción y revisión humana.")
         if metadata.get("estado_extraccion")=="ocr_asistido_pendiente_revision":
             if not _ocr_package_is_valid(repo,metadata,pdf_path,markdown_path,data_root,number,year): errors.append(f"Decreto {number}: paquete OCR incompleto, no verificable o incompatible con el PDF")
             fragments=metadata.get("fragmentos_decretos_vecinos_excluidos")
@@ -195,8 +254,8 @@ def audit(repo,inventory_path,year):
     report={
         "schema_version":"1.1","fecha_auditoria":datetime.now(timezone.utc).isoformat(),"anio":year,
         "fuente_reconciliada":inventory_path.relative_to(repo).as_posix(),"sha256_fuente_reconciliada":_hash_file(inventory_path),
-        "resumen":{"formato_indice":index_layout,"registros_fuente":len(source_records),"identidades_documentales":len(canonical),"pdfs_locales":len(actual_pdfs),"markdown":len(actual_md),"json":len(actual_json),"filas_indice":len(index_rows),"ids_indice_unicos":len(set(index_ids)),"paquetes_validados":len(validated),"documentos_con_fragmentos_vecinos_delimitados":len(neighbor_fragments),"discrepancias_fecha_documentadas":len(date_discrepancies),"documentos_sin_fecha_dado_detectable":len(no_dado),"documentos_ocr_pendientes_revision":len(ocr_pending),"documentos_fecha_no_parseable_con_alerta":len(documented_unparseable),"documentos_sin_linea_formal_numero_detectable":len(no_formal),"discrepancias_numero_formal_documentadas":len(formal_discrepancies),"grupos_pdf_canonicos_con_hash_repetido":len(duplicate_hashes),"errores":len(errors),"advertencias":len(warnings)},
-        "discrepancias_fecha":date_discrepancies,"documentos_sin_fecha_dado_detectable":no_dado,"documentos_ocr_pendientes_revision":ocr_pending,"fechas_no_parseables_documentadas":documented_unparseable,"documentos_sin_linea_formal_numero_detectable":no_formal,"discrepancias_numero_formal":formal_discrepancies,"fragmentos_vecinos_delimitados":neighbor_fragments,"grupos_pdf_canonicos_con_hash_repetido":duplicate_hashes,"rendiciones_especiales":special_renditions,"advertencias":warnings,"errores":errors,
+        "resumen":{"formato_indice":index_layout,"registros_fuente":len(source_records),"identidades_documentales":len(canonical),"pdfs_locales":len(actual_pdfs),"markdown":len(actual_md),"json":len(actual_json),"filas_indice":len(index_rows),"ids_indice_unicos":len(set(index_ids)),"paquetes_validados":len(validated),"documentos_con_fragmentos_vecinos_delimitados":len(neighbor_fragments),"discrepancias_fecha_documentadas":len(date_discrepancies),"documentos_sin_fecha_dado_detectable":len(no_dado),"documentos_ocr_pendientes_revision":len(ocr_pending),"documentos_anexo_sin_transcribir":len(annex_pending),"documentos_fecha_no_parseable_con_alerta":len(documented_unparseable),"documentos_sin_linea_formal_numero_detectable":len(no_formal),"discrepancias_numero_formal_documentadas":len(formal_discrepancies),"grupos_pdf_canonicos_con_hash_repetido":len(duplicate_hashes),"errores":len(errors),"advertencias":len(warnings)},
+        "discrepancias_fecha":date_discrepancies,"documentos_sin_fecha_dado_detectable":no_dado,"documentos_ocr_pendientes_revision":ocr_pending,"documentos_anexo_sin_transcribir":annex_pending,"fechas_no_parseables_documentadas":documented_unparseable,"documentos_sin_linea_formal_numero_detectable":no_formal,"discrepancias_numero_formal":formal_discrepancies,"fragmentos_vecinos_delimitados":neighbor_fragments,"grupos_pdf_canonicos_con_hash_repetido":duplicate_hashes,"rendiciones_especiales":special_renditions,"advertencias":warnings,"errores":errors,
     }
     return report
 

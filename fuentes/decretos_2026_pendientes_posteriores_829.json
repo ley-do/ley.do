@@ -1,0 +1,26 @@
+{
+  "tipo_contraste": "decretos_posteriores_al_inventario_2026_consultoria",
+  "fecha_consulta": "2026-12-01",
+  "alcance": "Contraste puntual con página y PDF oficiales de Presidencia. No constituye inventario exhaustivo ni paquete LEY.DO.",
+  "ultimo_numero_canonico_consultoria": "829-26",
+  "documentos_detectados_pendientes_normalizacion": [
+    {
+      "numero_observado_pagina": "840-36",
+      "numero_formal_pdf": "840-26",
+      "institucion_fuente": "Presidencia de la República Dominicana",
+      "url_fuente_oficial": "https://presidencia.gob.do/decretos/840-36",
+      "url_pdf_original": "https://presidencia.gob.do/sites/default/files/decree/2026-11/Decreto%20840-26.pdf",
+      "sha256_pdf_original_verificado": "c8298422574816eb32a3ee4a2b3f4a82857429f02e1b2f011d8fecd997c75e78",
+      "paginas_pdf": 2,
+      "fecha_observada_pdf": "24/11/2026",
+      "estado_publicacion_leydo": "descubierto",
+      "estado_revision": "pendiente_revision",
+      "notas": "El rótulo de la página oficial 840-36 contradice la línea formal NÚMERO: 840-26 del PDF enlazado; requiere conciliación editorial antes de crear paquete. El PDF respondió HTTP 200 y application/pdf el 01/12/2026."
+    }
+  ],
+  "incertidumbres": [
+    "La consulta oficial de Consultoría 2026 no incluyó este documento en el snapshot del 01/12/2026.",
+    "No se infieren ni se crean documentos 830-839 a partir de una brecha numérica.",
+    "La página y el PDF de Presidencia aquí citados no prueban cobertura exhaustiva de decretos posteriores al 829-26."
+  ]
+}

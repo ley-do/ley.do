@@ -5,7 +5,7 @@
 
 Año **2026**. Lista única: cada decreto aparece **una sola vez**. Pulse una fila para abrir el documento.
 
-<div class="leydo-year-summary"><span class="leydo-year-chip"><strong>752</strong> decretos</span><span class="leydo-year-chip">Actualizado del 16/03/2025 al 26/10/2026</span></div>
+<div class="leydo-year-summary"><span class="leydo-year-chip"><strong>829</strong> decretos</span><span class="leydo-year-chip">Último documento fechado: 19/11/2026</span></div>
 </div>
 
 !!! warning "Aviso"
@@ -13,10 +13,396 @@ Año **2026**. Lista única: cada decreto aparece **una sola vez**. Pulse una fi
 
 ## Notas editoriales
 
-- Inventario de Consultoría Jurídica consultado el 10/11/2026: paquetes verificados hasta el decreto 752-26 (documento fechado el 26/10/2026). Este listado no certifica exhaustividad.
-- La Presidencia publica documentos posteriores, incluidos los decretos [775-26](https://presidencia.gob.do/decretos/775-26) y [787-26](https://presidencia.gob.do/decretos/787-26), cuyos PDFs oficiales fueron localizados. **Todavía no forman parte de los paquetes normalizados de LEY.DO**; el contraste y las incertidumbres constan en `fuentes/decretos_2026_pendientes_posteriores_752.json` del repositorio.
+- Inventario de Consultoría Jurídica consultado el 01/12/2026: paquetes normalizados hasta el decreto 829-26, fechado el 19/11/2026. La transcripción permanece pendiente de revisión humana. Este listado no certifica exhaustividad.
+- La página oficial de Presidencia rotula [840-36](https://presidencia.gob.do/decretos/840-36), pero el PDF enlazado contiene la línea formal «NÚMERO: 840-26». **No forma parte de los paquetes de LEY.DO** hasta conciliar esa discrepancia; véase `fuentes/decretos_2026_pendientes_posteriores_829.json`. No se infieren los números intermedios.
+- El <a href="decreto-787-2026/">decreto 787-26</a> tiene un anexo escaneado de 48 páginas **en el PDF canónico de Consultoría** (páginas físicas 14–61), aún no transcrito en Markdown. La [rendición oficial de Presidencia](https://presidencia.gob.do/decretos/787-26) también lo contiene. La diferencia de rendiciones y ambos hashes constan en `fuentes/decretos_2026_rendiciones_oficiales_775_787.json`.
 
 <div class="leydo-doclist">
+<a class="leydo-doc" href="decreto-829-2026/">
+<span class="leydo-doc-num">829-2026</span>
+<span class="leydo-doc-date">19/11/2026</span>
+<span class="leydo-doc-title">Que concede una pensión especial del estado de rd$25,000.00 mensuales, al señor héctor danilo muñoz puello.</span>
+</a>
+<a class="leydo-doc" href="decreto-828-2026/">
+<span class="leydo-doc-num">828-2026</span>
+<span class="leydo-doc-date">19/11/2026</span>
+<span class="leydo-doc-title">Que concede pensiones especiales del estado a 37 personas y aumenta las pensiones de que disfrutan 5 personas.</span>
+</a>
+<a class="leydo-doc" href="decreto-827-2026/">
+<span class="leydo-doc-num">827-2026</span>
+<span class="leydo-doc-date">19/11/2026</span>
+<span class="leydo-doc-title">Que crea la cátedra biblioteca nacional pedro henríquez ureña, desarrollada y costeada por la biblioteca nacional pedro henríquez ureña</span>
+</a>
+<a class="leydo-doc" href="decreto-826-2026/">
+<span class="leydo-doc-num">826-2026</span>
+<span class="leydo-doc-date">18/11/2026</span>
+<span class="leydo-doc-title">Que designa a la señora sandra herminia abinader suero, embajadora extraordinaria y plenipotenciaria, concurrente, de nuestro país ante la república de túnez,…</span>
+</a>
+<a class="leydo-doc" href="decreto-825-2026/">
+<span class="leydo-doc-num">825-2026</span>
+<span class="leydo-doc-date">17/11/2026</span>
+<span class="leydo-doc-title">Que confirma al señor ernesto a. bournigal read, como superintendente del mercado de valores, por un periodo de cuatro (4) años.</span>
+</a>
+<a class="leydo-doc" href="decreto-824-2026/">
+<span class="leydo-doc-num">824-2026</span>
+<span class="leydo-doc-date">17/11/2026</span>
+<span class="leydo-doc-title">Que confirma a seis miembros de la junta monetaria por un periodo de dos (2) años.</span>
+</a>
+<a class="leydo-doc" href="decreto-823-2026/">
+<span class="leydo-doc-num">823-2026</span>
+<span class="leydo-doc-date">17/11/2026</span>
+<span class="leydo-doc-title">Que aumenta a la suma de rd$70,000.00 mensuales la pensión del estado de que disfruta el señor sergio augusto gonzález rodríguez.</span>
+</a>
+<a class="leydo-doc" href="decreto-822-2026/">
+<span class="leydo-doc-num">822-2026</span>
+<span class="leydo-doc-date">17/11/2026</span>
+<span class="leydo-doc-title">Que concede una pensión especial del estado de rd$75,000.00 mensuales al señor josé guillermo collado longo.</span>
+</a>
+<a class="leydo-doc" href="decreto-821-2026/">
+<span class="leydo-doc-num">821-2026</span>
+<span class="leydo-doc-date">17/11/2026</span>
+<span class="leydo-doc-title">Que instituye la gran gala de premios de la cultura como acto oficial único de carácter anual destinado a la entrega de premios, reconocimientos y…</span>
+</a>
+<a class="leydo-doc" href="decreto-820-2026/">
+<span class="leydo-doc-num">820-2026</span>
+<span class="leydo-doc-date">16/11/2026</span>
+<span class="leydo-doc-title">Que crea la comisión nacional para la implementación de las hojas de ruta contra la proliferación y el tráfico ilícito de armas, municiones y explosivos, como…</span>
+</a>
+<a class="leydo-doc" href="decreto-819-2026/">
+<span class="leydo-doc-num">819-2026</span>
+<span class="leydo-doc-date">16/11/2026</span>
+<span class="leydo-doc-title">Que concede pensiones especiales del estado a 32 personas.</span>
+</a>
+<a class="leydo-doc" href="decreto-818-2026/">
+<span class="leydo-doc-num">818-2026</span>
+<span class="leydo-doc-date">16/11/2026</span>
+<span class="leydo-doc-title">Que crea la fuerza de tarea interinstitucional para la integridad comercial y el combate al comercio ilícito, como instancia de coordinación entre los órganos…</span>
+</a>
+<a class="leydo-doc" href="decreto-817-2026/">
+<span class="leydo-doc-num">817-2026</span>
+<span class="leydo-doc-date">16/11/2026</span>
+<span class="leydo-doc-title">Que declara de utilidad pública e interés social una porción de terreno de 6,311.83 m2, propiedad de los señores luis ramón antonio fernández tavárez e ysaela…</span>
+</a>
+<a class="leydo-doc" href="decreto-816-2026/">
+<span class="leydo-doc-num">816-2026</span>
+<span class="leydo-doc-date">16/11/2026</span>
+<span class="leydo-doc-title">Que declara de utilidad pública e interés social un inmueble con una extensión de 601.50 m2, ubicado en el municipio y provincia la romana, propiedad de…</span>
+</a>
+<a class="leydo-doc" href="decreto-815-2026/">
+<span class="leydo-doc-num">815-2026</span>
+<span class="leydo-doc-date">12/11/2026</span>
+<span class="leydo-doc-title">Que concede pensiones especiales del estado a 47 personas.</span>
+</a>
+<a class="leydo-doc" href="decreto-814-2026/">
+<span class="leydo-doc-num">814-2026</span>
+<span class="leydo-doc-date">12/11/2026</span>
+<span class="leydo-doc-title">Que concede pensiones especiales del estado a 52 personas.</span>
+</a>
+<a class="leydo-doc" href="decreto-813-2026/">
+<span class="leydo-doc-num">813-2026</span>
+<span class="leydo-doc-date">12/11/2026</span>
+<span class="leydo-doc-title">Que concede pensiones especiales del estado a 33 personas.</span>
+</a>
+<a class="leydo-doc" href="decreto-812-2026/">
+<span class="leydo-doc-num">812-2026</span>
+<span class="leydo-doc-date">12/11/2026</span>
+<span class="leydo-doc-title">Que coloca en la honrosa situación de retiro, con disfrute de la pensión correspondiente, a su excelencia reverendísima monseñor francisco ozoria acosta,…</span>
+</a>
+<a class="leydo-doc" href="decreto-811-2026/">
+<span class="leydo-doc-num">811-2026</span>
+<span class="leydo-doc-date">11/11/2026</span>
+<span class="leydo-doc-title">Que deroga el decreto núm. 471-97, que transfiere al instituto nacional de la vivienda (invi), la administración y el uso de los recursos económicos de los…</span>
+</a>
+<a class="leydo-doc" href="decreto-810-2026/">
+<span class="leydo-doc-num">810-2026</span>
+<span class="leydo-doc-date">11/11/2026</span>
+<span class="leydo-doc-title">Que designa a los señores julio césar castaños guzmán, josé julio antonio de la altagracia cross frías y josé delio ares guzmán, miembros del consejo de…</span>
+</a>
+<a class="leydo-doc" href="decreto-809-2026/">
+<span class="leydo-doc-num">809-2026</span>
+<span class="leydo-doc-date">10/11/2026</span>
+<span class="leydo-doc-title">Que concede la nacionalidad dominicana, a título de naturalización ordinaria, a 31 personas. modifica el numeral 11 del artículo 1 del decreto núm. 637-26,…</span>
+</a>
+<a class="leydo-doc" href="decreto-808-2026/">
+<span class="leydo-doc-num">808-2026</span>
+<span class="leydo-doc-date">10/11/2026</span>
+<span class="leydo-doc-title">Que concede pensiones especiales del estado a 42 personas, y aumenta las pensiones del estado de que disfrutan 6 personas.</span>
+</a>
+<a class="leydo-doc" href="decreto-807-2026/">
+<span class="leydo-doc-num">807-2026</span>
+<span class="leydo-doc-date">10/11/2026</span>
+<span class="leydo-doc-title">Que concede pensiones especiales del estado a 41 personas, y aumenta a la suma de rd$40,000.00 mensuales la pensión de que disfruta la señora emely fernanda…</span>
+</a>
+<a class="leydo-doc" href="decreto-806-2026/">
+<span class="leydo-doc-num">806-2026</span>
+<span class="leydo-doc-date">10/11/2026</span>
+<span class="leydo-doc-title">Que concede una pensión especial del estado de rd$40,000.00 mensuales a la señora escolástica sotera vargas batista.</span>
+</a>
+<a class="leydo-doc" href="decreto-805-2026/">
+<span class="leydo-doc-num">805-2026</span>
+<span class="leydo-doc-date">10/11/2026</span>
+<span class="leydo-doc-title">Que concede pensiones especiales del estado a 47 personas de la alcaldía de san pedro de macorís.</span>
+</a>
+<a class="leydo-doc" href="decreto-804-2026/">
+<span class="leydo-doc-num">804-2026</span>
+<span class="leydo-doc-date">10/11/2026</span>
+<span class="leydo-doc-title">Que deroga el decreto núm. 221-12, mediante el cual se concedió exequatur al señor limuel v. dadulo, para ejercer la función de cónsul general honorario de la…</span>
+</a>
+<a class="leydo-doc" href="decreto-803-2026/">
+<span class="leydo-doc-num">803-2026</span>
+<span class="leydo-doc-date">10/11/2026</span>
+<span class="leydo-doc-title">Que modifica el artículo 3 del decreto núm. 705-26. designa a la señora miguelina de la salud ortíz jansen de suberví, vicecónsul en el consulado general de…</span>
+</a>
+<a class="leydo-doc" href="decreto-802-2026/">
+<span class="leydo-doc-num">802-2026</span>
+<span class="leydo-doc-date">10/11/2026</span>
+<span class="leydo-doc-title">Que dispone la colocación en honrosa situación de retiro voluntario, con disfrute de pensión del mayor juan rafael peralta arias, p.n., de acuerdo con la…</span>
+</a>
+<a class="leydo-doc" href="decreto-801-2026/">
+<span class="leydo-doc-num">801-2026</span>
+<span class="leydo-doc-date">10/11/2026</span>
+<span class="leydo-doc-title">Que modifica el artículo 1 del decreto núm. 321-24. autoriza a la operadora latin american free zone investment dominicana, inc., a ampliar la zona franca…</span>
+</a>
+<a class="leydo-doc" href="decreto-800-2026/">
+<span class="leydo-doc-num">800-2026</span>
+<span class="leydo-doc-date">10/11/2026</span>
+<span class="leydo-doc-title">Que modifica el párrafo 1 del artículo 1 del decreto núm. 407-23, para incluir a la junta de aviación civil (jac) entre las instituciones exceptuadas del…</span>
+</a>
+<a class="leydo-doc" href="decreto-799-2026/">
+<span class="leydo-doc-num">799-2026</span>
+<span class="leydo-doc-date">10/11/2026</span>
+<span class="leydo-doc-title">Que designa a monseñor julio césar corniel amaro, obispo de la diócesis de puerto plata, miembro y presidente honorífico del comité de administración y…</span>
+</a>
+<a class="leydo-doc" href="decreto-798-2026/">
+<span class="leydo-doc-num">798-2026</span>
+<span class="leydo-doc-date">09/11/2026</span>
+<span class="leydo-doc-title">Que modifica el decreto núm. 82-26, que establece las instituciones autorizadas para realizar los procedimientos de excepción por situaciones de seguridad…</span>
+</a>
+<a class="leydo-doc" href="decreto-797-2026/">
+<span class="leydo-doc-num">797-2026</span>
+<span class="leydo-doc-date">09/11/2026</span>
+<span class="leydo-doc-title">Que autoriza al ayuntamiento del municipio de sabana de la mar, provincia hato mayor a donar a favor del estado dominicano, una porción de terreno de…</span>
+</a>
+<a class="leydo-doc" href="decreto-796-2026/">
+<span class="leydo-doc-num">796-2026</span>
+<span class="leydo-doc-date">05/11/2026</span>
+<span class="leydo-doc-title">Que aumenta a la suma de rd$150,000.00 mensuales la pensión del estado de que disfruta el señor aníbal amparo garcía díaz. este decreto fue firmado por la…</span>
+</a>
+<a class="leydo-doc" href="decreto-795-2026/">
+<span class="leydo-doc-num">795-2026</span>
+<span class="leydo-doc-date">05/11/2026</span>
+<span class="leydo-doc-title">Que dispone la entrega en extradición al reino de españa del nacional español jonathan yera pozo. este decreto fue firmado por la señora raquel peña,…</span>
+</a>
+<a class="leydo-doc" href="decreto-794-2026/">
+<span class="leydo-doc-num">794-2026</span>
+<span class="leydo-doc-date">02/11/2026</span>
+<span class="leydo-doc-title">Dispone que la señora claritza rochtte peralta de senior, en adición a sus funciones de gobernadora civil de la provincia puerto plata, queda designada…</span>
+</a>
+<a class="leydo-doc" href="decreto-793-2026/">
+<span class="leydo-doc-num">793-2026</span>
+<span class="leydo-doc-date">02/11/2026</span>
+<span class="leydo-doc-title">Que concede pensiones especiales del estado a 24 personas.</span>
+</a>
+<a class="leydo-doc" href="decreto-792-2026/">
+<span class="leydo-doc-num">792-2026</span>
+<span class="leydo-doc-date">02/11/2026</span>
+<span class="leydo-doc-title">Que concede pensiones especiales del estado a 46 personas.</span>
+</a>
+<a class="leydo-doc" href="decreto-791-2026/">
+<span class="leydo-doc-num">791-2026</span>
+<span class="leydo-doc-date">02/11/2026</span>
+<span class="leydo-doc-title">Que concede la condecoración de la orden del mérito naval, con medalla al servicio distinguido, a la capitán de corbeta michelle mecklenburg, armada de los…</span>
+</a>
+<a class="leydo-doc" href="decreto-790-2026/">
+<span class="leydo-doc-num">790-2026</span>
+<span class="leydo-doc-date">02/11/2026</span>
+<span class="leydo-doc-title">Que autoriza a los ayuntamientos de santiago de los caballeros, provincia santiago y moca, provincia espaillat, a vender a diferentes personas varias…</span>
+</a>
+<a class="leydo-doc" href="decreto-789-2026/">
+<span class="leydo-doc-num">789-2026</span>
+<span class="leydo-doc-date">02/11/2026</span>
+<span class="leydo-doc-title">Que autoriza al ayuntamiento de baní, provincia peravia, a vender al señor nicio jonatan espinosa corcino, una porción de terreno de su propiedad, de 93.12…</span>
+</a>
+<a class="leydo-doc" href="decreto-788-2026/">
+<span class="leydo-doc-num">788-2026</span>
+<span class="leydo-doc-date">02/11/2026</span>
+<span class="leydo-doc-title">Que ratifica el permiso otorgado por el consejo nacional de zonas francas de exportación a la compañía alegría sando industrial, s.r.l., como operador de…</span>
+</a>
+<a class="leydo-doc" href="decreto-787-2026/">
+<span class="leydo-doc-num">787-2026</span>
+<span class="leydo-doc-date">02/11/2026</span>
+<span class="leydo-doc-title">Que aprueba el código de ética de la inteligencia artificial para los servicios públicos de la república dominicana.</span>
+</a>
+<a class="leydo-doc" href="decreto-786-2026/">
+<span class="leydo-doc-num">786-2026</span>
+<span class="leydo-doc-date">02/11/2026</span>
+<span class="leydo-doc-title">Que modifica el numeral 4 del artículo 4 del decreto núm. 262-24. dispone que el comité de administración y cuidado del estadio josé briceño estará integrado,…</span>
+</a>
+<a class="leydo-doc" href="decreto-785-2026/">
+<span class="leydo-doc-num">785-2026</span>
+<span class="leydo-doc-date">02/11/2026</span>
+<span class="leydo-doc-title">Que designa al señor eric antonio rivero martín, director general de la dirección general de ganadería. deroga el artículo 1 del decreto núm. 685-23 y el…</span>
+</a>
+<a class="leydo-doc" href="decreto-784-2026/">
+<span class="leydo-doc-num">784-2026</span>
+<span class="leydo-doc-date">30/10/2026</span>
+<span class="leydo-doc-title">Que modifica el artículo 2 del decreto núm. 82-26, que establece las instituciones autorizadas para realizar los procedimientos de excepción por situaciones…</span>
+</a>
+<a class="leydo-doc" href="decreto-783-2026/">
+<span class="leydo-doc-num">783-2026</span>
+<span class="leydo-doc-date">29/10/2026</span>
+<span class="leydo-doc-title">Que concede una pensión especial del estado de rd$15,000.00 mensuales al señor saturnino sánchez suárez.</span>
+</a>
+<a class="leydo-doc" href="decreto-782-2026/">
+<span class="leydo-doc-num">782-2026</span>
+<span class="leydo-doc-date">29/10/2026</span>
+<span class="leydo-doc-title">Que concede la condecoración de la orden del mérito naval, con medalla al servicio distinguido, al señor jorge cabezas fontanilla, cónsul general del reino de…</span>
+</a>
+<a class="leydo-doc" href="decreto-781-2026/">
+<span class="leydo-doc-num">781-2026</span>
+<span class="leydo-doc-date">29/10/2026</span>
+<span class="leydo-doc-title">Que otorga exequátur a varios profesionales, para que puedan ejercer sus distintas profesiones.</span>
+</a>
+<a class="leydo-doc" href="decreto-780-2026/">
+<span class="leydo-doc-num">780-2026</span>
+<span class="leydo-doc-date">29/10/2026</span>
+<span class="leydo-doc-title">Que otorga exequátur a 213 profesionales, para que puedan ejercer de licenciados en derecho.</span>
+</a>
+<a class="leydo-doc" href="decreto-779-2026/">
+<span class="leydo-doc-num">779-2026</span>
+<span class="leydo-doc-date">29/10/2026</span>
+<span class="leydo-doc-title">Que otorga exequátur a varios profesionales, para que puedan ejercer sus diferentes profesiones.</span>
+</a>
+<a class="leydo-doc" href="decreto-778-2026/">
+<span class="leydo-doc-num">778-2026</span>
+<span class="leydo-doc-date">29/10/2026</span>
+<span class="leydo-doc-title">Que autoriza al ayuntamiento de santiago de los caballeros a vender a diferentes personas 15 porciones de terrenos de su propiedad.</span>
+</a>
+<a class="leydo-doc" href="decreto-777-2026/">
+<span class="leydo-doc-num">777-2026</span>
+<span class="leydo-doc-date">29/10/2026</span>
+<span class="leydo-doc-title">Que asciende al sargento gustavo adolfo montalvo mena, p.n., al rango de primer teniente, p.n.</span>
+</a>
+<a class="leydo-doc" href="decreto-776-2026/">
+<span class="leydo-doc-num">776-2026</span>
+<span class="leydo-doc-date">29/10/2026</span>
+<span class="leydo-doc-title">Que designa al señor elías antonio santana germán, subdirector general de fiscalización de la dirección general de aduanas.</span>
+</a>
+<a class="leydo-doc" href="decreto-775-2026/">
+<span class="leydo-doc-num">775-2026</span>
+<span class="leydo-doc-date">29/10/2026</span>
+<span class="leydo-doc-title">Que designa a la señora sahiana licelot quezada melo, gobernadora civil de la provincia azua. deroga el artículo 1 del decreto núm. 193-24.</span>
+</a>
+<a class="leydo-doc" href="decreto-774-2026/">
+<span class="leydo-doc-num">774-2026</span>
+<span class="leydo-doc-date">29/10/2026</span>
+<span class="leydo-doc-title">Que dispone la entrega en extradición al reino de los países bajos, del nacional neerlandés reyno martín cijntje</span>
+</a>
+<a class="leydo-doc" href="decreto-773-2026/">
+<span class="leydo-doc-num">773-2026</span>
+<span class="leydo-doc-date">29/10/2026</span>
+<span class="leydo-doc-title">Que deroga el artículo 11 del decreto núm. 554-24, que designó a la señora yoselin garcía rodríguez, embajadora en el servicio interno del ministerio de…</span>
+</a>
+<a class="leydo-doc" href="decreto-772-2026/">
+<span class="leydo-doc-num">772-2026</span>
+<span class="leydo-doc-date">29/10/2026</span>
+<span class="leydo-doc-title">Que designa a las señoras erika ylonca álvarez rodríguez y sandra herminia abinader suero, embajadoras extraordinarias y plenipotenciarias, concurrentes, de…</span>
+</a>
+<a class="leydo-doc" href="decreto-771-2026/">
+<span class="leydo-doc-num">771-2026</span>
+<span class="leydo-doc-date">29/10/2026</span>
+<span class="leydo-doc-title">Que autoriza a varios oficiales subalternos de la fuerza aérea de la república dominicana, para que puedan aceptar y usar la condecoración de la “medalla al…</span>
+</a>
+<a class="leydo-doc" href="decreto-770-2026/">
+<span class="leydo-doc-num">770-2026</span>
+<span class="leydo-doc-date">29/10/2026</span>
+<span class="leydo-doc-title">Que concede pensiones especiales del estado a 6 personas y aumenta a la suma de rd$50,000.00 mensuales la pensión del estado de que disfruta el señor daniel…</span>
+</a>
+<a class="leydo-doc" href="decreto-769-2026/">
+<span class="leydo-doc-num">769-2026</span>
+<span class="leydo-doc-date">29/10/2026</span>
+<span class="leydo-doc-title">Que concede pensiones especiales del estado a 30 personas y aumenta las pensiones de que disfrutan 2 personas.</span>
+</a>
+<a class="leydo-doc" href="decreto-768-2026/">
+<span class="leydo-doc-num">768-2026</span>
+<span class="leydo-doc-date">29/10/2026</span>
+<span class="leydo-doc-title">Que modifica el numeral 34 del literal b), del artículo 1 del decreto núm. 145-26, referente a josé mercedes del león victoriano, licenciado en contabilidad;…</span>
+</a>
+<a class="leydo-doc" href="decreto-767-2026/">
+<span class="leydo-doc-num">767-2026</span>
+<span class="leydo-doc-date">29/10/2026</span>
+<span class="leydo-doc-title">Que otorga exequátur a varios profesionales, para que puedan ejercer diferentes profesiones.</span>
+</a>
+<a class="leydo-doc" href="decreto-766-2026/">
+<span class="leydo-doc-num">766-2026</span>
+<span class="leydo-doc-date">29/10/2026</span>
+<span class="leydo-doc-title">Que otorga exequátur a varios profesionales, para que puedan ejercer sus respectivas profesiones.</span>
+</a>
+<a class="leydo-doc" href="decreto-765-2026/">
+<span class="leydo-doc-num">765-2026</span>
+<span class="leydo-doc-date">28/10/2026</span>
+<span class="leydo-doc-title">Que declara de utilidad pública e interés social varias porciones de terrenos ubicadas en el municipio nagua, provincia maría trinidad sánchez, propiedad de…</span>
+</a>
+<a class="leydo-doc" href="decreto-764-2026/">
+<span class="leydo-doc-num">764-2026</span>
+<span class="leydo-doc-date">27/10/2026</span>
+<span class="leydo-doc-title">Que concede una pensión especial del estado de rd$55,000.00 mensuales, al señor tranquilino ramón díaz rosario.</span>
+</a>
+<a class="leydo-doc" href="decreto-763-2026/">
+<span class="leydo-doc-num">763-2026</span>
+<span class="leydo-doc-date">27/10/2026</span>
+<span class="leydo-doc-title">Que concede pensiones especiales del estado a 82 personas</span>
+</a>
+<a class="leydo-doc" href="decreto-762-2026/">
+<span class="leydo-doc-num">762-2026</span>
+<span class="leydo-doc-date">27/10/2026</span>
+<span class="leydo-doc-title">Que autoriza al ayuntamiento de baní, provincia peravia, a vender al señor tirso antonio guzmán garcía, una porción de terreno de 91.53 mt2, ubicada en dicho…</span>
+</a>
+<a class="leydo-doc" href="decreto-761-2026/">
+<span class="leydo-doc-num">761-2026</span>
+<span class="leydo-doc-date">27/10/2026</span>
+<span class="leydo-doc-title">Que concede la condecoración de la orden del mérito policial en su primera clase, con distintivos verde, azul y blanco, a 294 oficiales superiores y…</span>
+</a>
+<a class="leydo-doc" href="decreto-760-2026/">
+<span class="leydo-doc-num">760-2026</span>
+<span class="leydo-doc-date">26/10/2026</span>
+<span class="leydo-doc-title">Que concede pensiones especiales del estado de rd$25,000.00 mensuales a 11 personas.</span>
+</a>
+<a class="leydo-doc" href="decreto-759-2026/">
+<span class="leydo-doc-num">759-2026</span>
+<span class="leydo-doc-date">26/10/2026</span>
+<span class="leydo-doc-title">Que concede pensiones especiales del estado a 42 personas.</span>
+</a>
+<a class="leydo-doc" href="decreto-758-2026/">
+<span class="leydo-doc-num">758-2026</span>
+<span class="leydo-doc-date">26/10/2026</span>
+<span class="leydo-doc-title">Que concede pensiones especiales del estado a 43 personas.</span>
+</a>
+<a class="leydo-doc" href="decreto-757-2026/">
+<span class="leydo-doc-num">757-2026</span>
+<span class="leydo-doc-date">26/10/2026</span>
+<span class="leydo-doc-title">Que designa a la señora ana maría de la cruz sánchez, viceministra de infraestructura vial del ministerio de obras públicas y comunicaciones (mopc). deroga el…</span>
+</a>
+<a class="leydo-doc" href="decreto-756-2026/">
+<span class="leydo-doc-num">756-2026</span>
+<span class="leydo-doc-date">26/10/2026</span>
+<span class="leydo-doc-title">Que concede pensiones especiales del estado a 43 personas, y aumenta la pensión del estado de que disfruta la señora jesucita corporán lorenzo.</span>
+</a>
+<a class="leydo-doc" href="decreto-755-2026/">
+<span class="leydo-doc-num">755-2026</span>
+<span class="leydo-doc-date">26/10/2026</span>
+<span class="leydo-doc-title">Que aumenta las pensiones del estado de que disfrutan 5 personas del sector salud.</span>
+</a>
+<a class="leydo-doc" href="decreto-754-2026/">
+<span class="leydo-doc-num">754-2026</span>
+<span class="leydo-doc-date">26/10/2026</span>
+<span class="leydo-doc-title">Que dispone la entrega en extradición a la república francesa, del nacional dominicano david maikel de los santos, también conocido como david maikel paterson.</span>
+</a>
+<a class="leydo-doc" href="decreto-753-2026/">
+<span class="leydo-doc-num">753-2026</span>
+<span class="leydo-doc-date">26/10/2026</span>
+<span class="leydo-doc-title">Que concede la condecoración de la orden del mérito de duarte, sánchez y mella, en el grado de gran cruz placa de plata, al doctor qu dongyu, en…</span>
+</a>
 <a class="leydo-doc" href="decreto-752-2026/">
 <span class="leydo-doc-num">752-2026</span>
 <span class="leydo-doc-date">26/10/2026</span>
