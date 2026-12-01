@@ -6,7 +6,7 @@ import unittest
 import fitz
 from pathlib import Path
 
-from scripts.generar_portadas_anuales_decretos import render_year, render_hub
+from scripts.generar_portadas_anuales_decretos import render_year, render_hub, extract_notes
 from scripts.procesar_decretos_consultoria import generate_index
 
 
@@ -15,6 +15,15 @@ def make_pdf(text):
 
 
 class PortadasAnualesDecretosTests(unittest.TestCase):
+    def test_notas_no_arrastran_encapsulados_de_portada_anterior(self):
+        old = ('# Decretos 2026\n\n## Notas editoriales\n'
+               'Se conserva esta nota.\n\n'
+               '<div class="leydo-doclist">\n'
+               '<a class="leydo-doc" href="decreto-752-2026/">Anterior</a>\n'
+               '</div>\n')
+        self.assertEqual(extract_notes(old), ['## Notas editoriales\nSe conserva esta nota.'])
+        self.assertEqual(extract_notes(old)[0].count('leydo-doc'), 0)
+
     def test_hub_ordena_anios_recientes_primero(self):
         with tempfile.TemporaryDirectory() as td:
             root=Path(td)
@@ -58,6 +67,7 @@ class PortadasAnualesDecretosTests(unittest.TestCase):
             content = (repo / "docs/decretos/2026/index.md").read_text(encoding="utf-8")
 
             self.assertLess(content.index("002-2026"), content.index("001-2026"))
+            self.assertIn("Último documento fechado: 02/01/2026", content)
             self.assertIn('href="decreto-002-2026/"', content)
             self.assertNotIn("decreto-002-2026.md", content)
             self.assertIn("Título reconciliado 2", content)
