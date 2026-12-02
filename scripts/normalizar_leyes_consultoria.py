@@ -177,7 +177,8 @@ def extract(pdf, number, yy):
                 continue
             # Una referencia a otra ley dentro del articulado no es frontera documental.
             # Solo recortar un documento vecino después de la promulgación presidencial.
-            previous = (texts[begin[0]][begin[1]:] + "\n"
+            previous = (chunk[:match.start()] if page_index == begin[0] else
+                        texts[begin[0]][begin[1]:] + "\n"
                         + "\n".join(texts[begin[0]+1:page_index]) + "\n"
                         + chunk[:match.start()])
             if re.search(r"\bPROMULGO\b[\s\S]{0,1500}\bDAD[AO]\b", previous, re.I):

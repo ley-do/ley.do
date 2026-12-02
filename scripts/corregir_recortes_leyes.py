@@ -194,6 +194,16 @@ def audit(repo: Path, report_path: Path) -> dict:
                    and str(entry.get('numero','')).split('-')[0].lstrip('0') == str(number)]
         source = sources[0] if len(sources) == 1 else {}
         date_source = source.get('fecha_documento','')
+        provenance_fields = {
+            'url_fuente_oficial':'url_fuente_oficial',
+            'url_documento_oficial':'url_documento_consultoria_abrir',
+            'url_pdf_original':'url_documento_consultoria_descargar',
+            'institucion_fuente':'institucion_fuente',
+            'gaceta_oficial':'gaceta_oficial',
+            'fecha_consulta':'fecha_consulta',
+        }
+        provenance_matches = all(meta.get(key) == source.get(source_key)
+                                 for key,source_key in provenance_fields.items())
         numbers = [int(n) for n in re.findall(r'(?m)^### Página (\d+) del PDF$', md)]
         discrepancy = date_source != source_date
         alert = any(date_source in note and source_date in note for note in meta.get('alertas_revision',[]))
@@ -209,7 +219,9 @@ def audit(repo: Path, report_path: Path) -> dict:
                 or meta.get('estado_fecha_texto_pdf') != 'detectada'
                 or (discrepancy and not (alert and date_source in md and source_date in md))
                 or meta['estado_revision'] != 'pendiente_revision'
-                or source.get('url_documento_consultoria_descargar') != meta['url_pdf_original']
+                or meta.get('tipo_documento') != 'ley'
+                or int(meta.get('numero','-1')) != number or int(meta.get('anio','-1')) != year
+                or not provenance_matches
                 or 'PROMULGO' not in md.upper() or not re.search(r'\bDAD[AO]\b',md.upper())):
             failures.append(stem)
     if failures:

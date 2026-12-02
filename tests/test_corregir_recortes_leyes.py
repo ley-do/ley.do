@@ -44,6 +44,31 @@ class CorreccionRecortesTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError,'ley-047-2025'):
                     correction.audit(ROOT, REPORT)
 
+    def test_procedencia_falsificada_se_rechaza(self):
+        original_loads = json.loads
+        target = (2025, 47)
+        for field, forged in (
+            ('url_documento_oficial','https://evil.invalid/forged'),
+            ('url_fuente_oficial','https://evil.invalid/fuente'),
+            ('institucion_fuente','Institución inventada'),
+            ('gaceta_oficial','00000'),
+            ('fecha_consulta','2001-01-01'),
+        ):
+            with self.subTest(field=field):
+                def tampered(text, *args, **kwargs):
+                    value = original_loads(text, *args, **kwargs)
+                    if isinstance(value,dict) and value.get('tipo_auditoria') == 'correccion_recortes_leyes_2016_2026':
+                        value['documentos'] = [row for row in value['documentos']
+                                               if (row['year'],row['number']) == target]
+                        value['documentos_corregidos'] = 1
+                    elif isinstance(value,dict) and value.get('document_id_consultoria') == '3403699':
+                        value[field] = forged
+                    return value
+                with patch.object(correction,'changed_identities',return_value={target}):
+                    with patch.object(correction.json,'loads',side_effect=tampered):
+                        with self.assertRaisesRegex(ValueError,'ley-047-2025'):
+                            correction.audit(ROOT,REPORT)
+
     def test_reporte_incompleto_se_rechaza_aunque_ajuste_conteo(self):
         original_loads = json.loads
         def incomplete(text, *args, **kwargs):

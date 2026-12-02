@@ -33,6 +33,20 @@ class SegmentacionLey(unittest.TestCase):
             self.assertEqual(trimmed, [])
             self.assertIn("Texto posterior", pages[1])
 
+    def test_cita_en_misma_pagina_antes_de_promulgacion_no_trunca(self):
+        directory, path = self.pdf(
+            "Ley núm. 86-26\nArtículo 1. Remite a otra ley.\n"
+            "Ley núm. 72-02, citada como referencia.\n"
+            "Artículo 2. El texto continúa aquí.\n"
+            "PROMULGO la presente ley.\nDADA en Santo Domingo.\nFirma"
+        )
+        with directory:
+            pages, _, trimmed = extract(path, 86, "26")
+            self.assertEqual(trimmed, [])
+            self.assertEqual(len(pages), 1)
+            self.assertIn("El texto continúa aquí", pages[0])
+            self.assertIn("DADA en Santo Domingo", pages[0])
+
     def test_ley_vecina_despues_del_cierre_se_excluye(self):
         directory, path = self.pdf(
             "Ley núm. 36-26\nArticulado de 36.\nPROMULGO.\nDADA en Santo Domingo.\nLey núm. 37-26\nTexto ajeno."
