@@ -119,7 +119,7 @@ def extract(pdf, number, yy):
         rf"(?im)^(?:{header})\s*(?P<numero>0*{number}\s*-\s*(?P<anio>\d{{2}}|\d{{4}}))\b"
     )
     neighbor = re.compile(
-        rf"(?im)^(?:{header})\s*(?P<numero>\d+)\s*-\s*(?P<anio>\d{{2}}|\d{{4}})\b"
+        rf"(?im)^(?:(?:{header})|(?:Dec(?:reto)?\.?\s*(?:n[uú]m|No)\.?:?))\s*(?P<numero>\d+)\s*-\s*(?P<anio>\d{{2}}|\d{{4}})\b"
     )
     begin = None
     for page_index, text in enumerate(texts):
@@ -175,7 +175,12 @@ def extract(pdf, number, yy):
             # The same law number often repeats after "EL CONGRESO NACIONAL".
             if candidate_number == number:
                 continue
-            if match.start() > 40:
+            # Una referencia a otra ley dentro del articulado no es frontera documental.
+            # Solo recortar un documento vecino después de la promulgación presidencial.
+            previous = (texts[begin[0]][begin[1]:] + "\n"
+                        + "\n".join(texts[begin[0]+1:page_index]) + "\n"
+                        + chunk[:match.start()])
+            if re.search(r"\bPROMULGO\b[\s\S]{0,1500}\bDAD[AO]\b", previous, re.I):
                 end = match.start()
                 trimmed.append(candidate_number)
                 break

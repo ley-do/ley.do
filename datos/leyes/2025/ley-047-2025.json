@@ -15,18 +15,17 @@
   "ruta_markdown": "docs/leyes/2025/ley-047-2025.md",
   "ruta_json": "datos/leyes/2025/ley-047-2025.json",
   "sha256_pdf_original": "baaf9411b9ea18f61280c61fed956251397f4b83b06e839035864872c25d3e27",
-  "sha256_markdown": "2633e8651a1ca450e0f0c75f85a147ba9c20ddc8a425a7213fc781b905076650",
+  "sha256_markdown": "830e30835434fc38046b32d5647711e8e5c640e99f3936dadb03f5bcf52b2494",
   "estado_revision": "pendiente_revision",
   "estado_publicacion": "normalizado",
   "estado_extraccion": "extraido_desde_pdf_oficial",
-  "fragmentos_documentos_vecinos_excluidos": [
-    340
-  ],
-  "fecha_texto_pdf_detectada": "",
-  "estado_fecha_texto_pdf": "clausula_dado_no_parseable",
+  "fragmentos_documentos_vecinos_excluidos": [],
+  "fecha_texto_pdf_detectada": "28/07/2025",
+  "estado_fecha_texto_pdf": "detectada",
   "commit_publicacion": "",
   "notas": "Texto extraído automáticamente desde PDF oficial; verificar contra el PDF antes de aprobar.",
+  "fecha_metadata_fuente": "11/08/2025",
   "alertas_revision": [
-    "La cláusula DADO del PDF no pudo parsearse sin inferencia."
+    "La metadata oficial consultada indica 11/08/2025, mientras el apartado DADO del PDF indica 28/07/2025. Se conservan ambos valores para revisión humana."
   ]
 }

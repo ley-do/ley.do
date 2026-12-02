@@ -15,18 +15,13 @@
   "ruta_markdown": "docs/leyes/2025/ley-046-2025.md",
   "ruta_json": "datos/leyes/2025/ley-046-2025.json",
   "sha256_pdf_original": "24d320b71ea8f25465e7b7ddf68f961d58f07bac9e486c3bae7d18f06960b5d3",
-  "sha256_markdown": "f16a2dc627eee2e3acb6e484b6426aeef93a69aa78c21531a9c2ccc06b712a83",
+  "sha256_markdown": "a9d75a20839d12500f371c2b5d5b0dd4db7914092a39c5e539ccfd00229b94c0",
   "estado_revision": "pendiente_revision",
   "estado_publicacion": "normalizado",
   "estado_extraccion": "extraido_desde_pdf_oficial",
-  "fragmentos_documentos_vecinos_excluidos": [
-    137
-  ],
-  "fecha_texto_pdf_detectada": "",
-  "estado_fecha_texto_pdf": "clausula_dado_no_detectada",
+  "fragmentos_documentos_vecinos_excluidos": [],
+  "fecha_texto_pdf_detectada": "21/07/2025",
+  "estado_fecha_texto_pdf": "detectada",
   "commit_publicacion": "",
-  "notas": "Texto extraído automáticamente desde PDF oficial; verificar contra el PDF antes de aprobar.",
-  "alertas_revision": [
-    "No se detectó una cláusula DADO parseable en el segmento extraído del PDF."
-  ]
+  "notas": "Texto extraído automáticamente desde PDF oficial; verificar contra el PDF antes de aprobar."
 }
