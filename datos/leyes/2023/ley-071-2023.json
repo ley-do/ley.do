@@ -15,18 +15,13 @@
   "ruta_markdown": "docs/leyes/2023/ley-071-2023.md",
   "ruta_json": "datos/leyes/2023/ley-071-2023.json",
   "sha256_pdf_original": "3d624b547f031d413b89aef3c01db30f34e8db7f66f0c87ebdb556d331225917",
-  "sha256_markdown": "0c9860ac7d0259d9a7d06418b3e44d69ef912bdbca21f673cc1a6109fe820a2c",
+  "sha256_markdown": "52102c8410e3ffa01a1fb63aab80494aa4617c4cc0d5db82eabac09230dd8065",
   "estado_revision": "pendiente_revision",
   "estado_publicacion": "normalizado",
   "estado_extraccion": "extraido_desde_pdf_oficial",
-  "fragmentos_documentos_vecinos_excluidos": [
-    158
-  ],
-  "fecha_texto_pdf_detectada": "",
-  "estado_fecha_texto_pdf": "clausula_dado_no_detectada",
+  "fragmentos_documentos_vecinos_excluidos": [],
+  "fecha_texto_pdf_detectada": "08/12/2023",
+  "estado_fecha_texto_pdf": "detectada",
   "commit_publicacion": "",
-  "notas": "Texto extraído automáticamente desde PDF oficial; verificar contra el PDF antes de aprobar.",
-  "alertas_revision": [
-    "No se detectó una cláusula DADO parseable en el segmento extraído del PDF."
-  ]
+  "notas": "Texto extraído automáticamente desde PDF oficial; verificar contra el PDF antes de aprobar."
 }

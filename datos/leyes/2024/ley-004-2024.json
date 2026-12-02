@@ -15,18 +15,13 @@
   "ruta_markdown": "docs/leyes/2024/ley-004-2024.md",
   "ruta_json": "datos/leyes/2024/ley-004-2024.json",
   "sha256_pdf_original": "7c6fc59e69b3cebee41785b41e959723cb3547e999f72d20e215c13072c062e2",
-  "sha256_markdown": "594bc1237799f30f59f03451e6aeab422ad881cc976312fd043806117a29281a",
+  "sha256_markdown": "d425dc9a6331bf8f5e67a1d66738145308b7bd1cd4de0f3eb4458274b9f37247",
   "estado_revision": "pendiente_revision",
   "estado_publicacion": "normalizado",
   "estado_extraccion": "extraido_desde_pdf_oficial",
-  "fragmentos_documentos_vecinos_excluidos": [
-    158
-  ],
-  "fecha_texto_pdf_detectada": "",
-  "estado_fecha_texto_pdf": "clausula_dado_no_detectada",
+  "fragmentos_documentos_vecinos_excluidos": [],
+  "fecha_texto_pdf_detectada": "16/01/2024",
+  "estado_fecha_texto_pdf": "detectada",
   "commit_publicacion": "",
-  "notas": "Texto extraído automáticamente desde PDF oficial; verificar contra el PDF antes de aprobar.",
-  "alertas_revision": [
-    "No se detectó una cláusula DADO parseable en el segmento extraído del PDF."
-  ]
+  "notas": "Texto extraído automáticamente desde PDF oficial; verificar contra el PDF antes de aprobar."
 }

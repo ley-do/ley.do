@@ -15,18 +15,13 @@
   "ruta_markdown": "docs/leyes/2021/ley-170-2021.md",
   "ruta_json": "datos/leyes/2021/ley-170-2021.json",
   "sha256_pdf_original": "62dd8b3f8d516ed40d2d4a5563b736e136e1749e56ded2513116653aaae7cb9c",
-  "sha256_markdown": "3d8bac5817016487397259841775c5097af04c1afe79118c86b7a0a8567cd48f",
+  "sha256_markdown": "56d4c614e9c6b3c63d0df358b53a69a5e512055d855d0e72eed265151454e10e",
   "estado_revision": "pendiente_revision",
   "estado_publicacion": "normalizado",
   "estado_extraccion": "extraido_desde_pdf_oficial",
-  "fragmentos_documentos_vecinos_excluidos": [
-    340
-  ],
-  "fecha_texto_pdf_detectada": "",
-  "estado_fecha_texto_pdf": "clausula_dado_no_detectada",
+  "fragmentos_documentos_vecinos_excluidos": [],
+  "fecha_texto_pdf_detectada": "14/08/2021",
+  "estado_fecha_texto_pdf": "detectada",
   "commit_publicacion": "",
-  "notas": "Texto extraído automáticamente desde PDF oficial; verificar contra el PDF antes de aprobar.",
-  "alertas_revision": [
-    "No se detectó una cláusula DADO parseable en el segmento extraído del PDF."
-  ]
+  "notas": "Texto extraído automáticamente desde PDF oficial; verificar contra el PDF antes de aprobar."
 }
