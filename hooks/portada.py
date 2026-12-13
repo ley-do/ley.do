@@ -1,10 +1,12 @@
 """Presenta en la portada las mismas filas que publican los directorios."""
 from collections import Counter
+from hashlib import sha256
 from html import unescape
 import json
 from pathlib import Path
 import re
 
+from mkdocs.structure.files import File
 from mkdocs.utils import write_file
 
 
@@ -16,6 +18,28 @@ FILA = re.compile(
     r'<span class="leydo-doc-date">([^<]+)</span>\s*'
     r'<span class="leydo-doc-title">([^<]+)</span>\s*</a>'
 )
+
+
+def on_files(files, *, config):
+    """El HTML y sus recursos deben coincidir aun con versiones anteriores en caché."""
+    for recursos, ruta in (
+        (config.extra_css, "assets/stylesheets/leydo.css"),
+        (config.extra_javascript, "assets/javascripts/leydo.js"),
+    ):
+        original = files.get_file_from_path(ruta)
+        contenido = original.content_bytes
+        base, extension = ruta.rsplit(".", 1)
+        version = sha256(contenido).hexdigest()[:12]
+        destino = f"{base}.{version}.{extension}"
+        # Conservar también la ruta estable para las páginas que ya están abiertas.
+        files.append(File.generated(config, destino, content=contenido))
+        for i, recurso in enumerate(recursos):
+            # mkdocs serve puede reutilizar la configuración entre dos compilaciones.
+            if isinstance(recurso, str) and re.fullmatch(
+                rf"{re.escape(base)}(?:\.[a-f0-9]{{12}})?\.{extension}", recurso
+            ):
+                recursos[i] = destino
+    return files
 
 
 def on_page_markdown(markdown, *, page, config, files):
