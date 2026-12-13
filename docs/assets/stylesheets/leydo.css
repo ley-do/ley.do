@@ -433,6 +433,7 @@ body:has(.library-landing) .md-sidebar--secondary,
   color: var(--library-ink);
 }
 .library-search svg, .library-catalog svg {
+  height: auto;
   fill: none;
   stroke: currentColor;
   stroke-width: 1.6;

@@ -6,7 +6,7 @@
   </div>
   <form class="library-search" role="search" aria-label="Buscar en las colecciones" hidden>
     <label class="library-query">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="m15.5 15.5 6 6"/></svg>
+      <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="m15.5 15.5 6 6"/></svg>
       <input type="search" name="consulta" aria-label="Número o tema" placeholder="Número o tema" maxlength="160">
     </label>
     <label>Tipo<select name="tipo">
@@ -39,17 +39,17 @@
     </div>
     <div class="library-catalog">
       <a href="constitucion/">
-        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 10Q13 5 3 7v25q10-2 17 3 7-5 17-3V7Q27 5 20 10v25M8 13q4-1 8 1m-8 5q4-1 8 1m-8 5q4-1 8 1m8-12q4-2 8-1m-8 7q4-2 8-1m-8 7q4-2 8-1"/></svg>
+        <svg width="40" height="40" fill="none" stroke="currentColor" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 10Q13 5 3 7v25q10-2 17 3 7-5 17-3V7Q27 5 20 10v25M8 13q4-1 8 1m-8 5q4-1 8 1m-8 5q4-1 8 1m8-12q4-2 8-1m-8 7q4-2 8-1m-8 7q4-2 8-1"/></svg>
         <span>Constituciones</span>
         <small>{{ constitucion }} documentos <i>·</i> {{ periodo_constitucion }}</small>
       </a>
       <a href="leyes/">
-        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 11 20 3l16 8v3H4zM7 17v12m4-12v12m7-12v12m4-12v12m7-12v12m4-12v12M5 33h30M2 37h36"/><circle cx="20" cy="9" r="1"/></svg>
+        <svg width="40" height="40" fill="none" stroke="currentColor" viewBox="0 0 40 40" aria-hidden="true"><path d="M4 11 20 3l16 8v3H4zM7 17v12m4-12v12m7-12v12m4-12v12m7-12v12m4-12v12M5 33h30M2 37h36"/><circle cx="20" cy="9" r="1"/></svg>
         <span>Leyes</span>
         <small>{{ leyes }} documentos <i>·</i> {{ periodo_leyes }}</small>
       </a>
       <a href="decretos/">
-        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M21 35H6V4h27v14M12 11h15m-15 5h15m-15 5h7m-7 5h5M25 30l-2 7 5-2 4 2-1-7"/><circle cx="28" cy="25" r="6"/><circle cx="28" cy="25" r="2.5"/></svg>
+        <svg width="40" height="40" fill="none" stroke="currentColor" viewBox="0 0 40 40" aria-hidden="true"><path d="M21 35H6V4h27v14M12 11h15m-15 5h15m-15 5h7m-7 5h5M25 30l-2 7 5-2 4 2-1-7"/><circle cx="28" cy="25" r="6"/><circle cx="28" cy="25" r="2.5"/></svg>
         <span>Decretos</span>
         <small>{{ decretos }} documentos <i>·</i> {{ periodo_decretos }}</small>
       </a>
