@@ -1,42 +1,65 @@
-<section class="library-landing">
+<section class="library-landing" aria-labelledby="portada">
   <div class="library-lead">
-    <div class="library-lead__copy">
-      <span class="library-overline">Consulta documental · República Dominicana</span>
-      <h1>Una biblioteca legal hecha para verificar.</h1>
-      <p>Textos legales organizados con sus fuentes, originales y metadatos para que personas y máquinas puedan encontrar el documento sin perder su procedencia.</p>
-      <div class="library-actions">
-        <a href="#colecciones">Entrar a las colecciones</a>
-        <a href="acerca/">Conocer el método</a>
-      </div>
+    <span class="library-overline">Biblioteca jurídica independiente</span>
+    <h1 id="portada">Legislación <em>dominicana</em></h1>
+    <p>Busca una norma por número o tema y consulta su fuente oficial.</p>
+  </div>
+  <form class="library-search" role="search" aria-label="Buscar en las colecciones" hidden>
+    <label class="library-query">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="m15.5 15.5 6 6"/></svg>
+      <input type="search" name="consulta" aria-label="Número o tema" placeholder="Número o tema" maxlength="160">
+    </label>
+    <label>Tipo<select name="tipo">
+      <option value="">Todos</option>
+      <option value="constitucion">Constituciones</option>
+      <option value="leyes">Leyes</option>
+      <option value="decretos">Decretos</option>
+    </select></label>
+    <label>Año<input name="anio" inputmode="numeric" placeholder="Todos" pattern="[0-9]{4}" maxlength="4" title="Escribe el año con cuatro cifras"></label>
+    <button type="submit">Buscar</button>
+  </form>
+  <div class="library-examples" hidden>
+    <span>Prueba con</span>
+    <button type="button">47-25</button>
+    <button type="button">Alquileres</button>
+    <button type="button">Constitución 2024</button>
+  </div>
+  <section class="library-results" hidden aria-label="Resultados del catálogo">
+    <div class="library-heading">
+      <h2 role="status" tabindex="-1"></h2>
+      <button type="button" data-clear>Limpiar búsqueda</button>
     </div>
-
-    <nav class="library-catalog" id="colecciones" aria-label="Colecciones documentales">
-      <div class="library-catalog__head">
-        <span>Catálogo</span>
-        <span>Acceso</span>
-      </div>
+    <div class="leydo-doclist"></div>
+    <button type="button" data-more hidden>Ver más resultados</button>
+  </section>
+  <nav id="colecciones" aria-labelledby="titulo-colecciones">
+    <div class="library-heading">
+      <h2 id="titulo-colecciones">Colecciones</h2>
+      <span>{{ total }} documentos</span>
+    </div>
+    <div class="library-catalog">
       <a href="constitucion/">
-        <span>Constitución</span>
-        <small>Consultar <span aria-hidden="true">↗</span></small>
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 10Q13 5 3 7v25q10-2 17 3 7-5 17-3V7Q27 5 20 10v25M8 13q4-1 8 1m-8 5q4-1 8 1m-8 5q4-1 8 1m8-12q4-2 8-1m-8 7q4-2 8-1m-8 7q4-2 8-1"/></svg>
+        <span>Constituciones</span>
+        <small>{{ constitucion }} documentos <i>·</i> {{ periodo_constitucion }}</small>
       </a>
       <a href="leyes/">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 11 20 3l16 8v3H4zM7 17v12m4-12v12m7-12v12m4-12v12m7-12v12m4-12v12M5 33h30M2 37h36"/><circle cx="20" cy="9" r="1"/></svg>
         <span>Leyes</span>
-        <small>Por año <span aria-hidden="true">↗</span></small>
+        <small>{{ leyes }} documentos <i>·</i> {{ periodo_leyes }}</small>
       </a>
       <a href="decretos/">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M21 35H6V4h27v14M12 11h15m-15 5h15m-15 5h7m-7 5h5M25 30l-2 7 5-2 4 2-1-7"/><circle cx="28" cy="25" r="6"/><circle cx="28" cy="25" r="2.5"/></svg>
         <span>Decretos</span>
-        <small>Por año <span aria-hidden="true">↗</span></small>
+        <small>{{ decretos }} documentos <i>·</i> {{ periodo_decretos }}</small>
       </a>
-      <a href="resoluciones/">
-        <span>Resoluciones</span>
-        <small>En progreso <span aria-hidden="true">↗</span></small>
-      </a>
-      <a href="proyectos/">
-        <span>Proyectos</span>
-        <small>En progreso <span aria-hidden="true">↗</span></small>
-      </a>
-    </nav>
-  </div>
+    </div>
+    <div class="library-pending">
+      <span>En preparación</span>
+      <a href="resoluciones/">Resoluciones</a>
+      <a href="proyectos/">Proyectos</a>
+    </div>
+  </nav>
 </section>
 
 <section class="library-disclaimer" aria-label="Descargo legal">
@@ -46,36 +69,7 @@
 </section>
 
 <section class="library-method" id="metodo">
-  <div class="library-method__intro">
-    <span class="library-overline">La promesa del archivo</span>
-    <h2>Conservar el texto y también su historia.</h2>
-    <p>La interfaz no oculta el proceso: muestra procedencia, formatos disponibles y estado de revisión.</p>
-  </div>
-
-  <div class="library-principles">
-    <article>
-      <span class="library-glyph" aria-hidden="true"><i></i><i></i><i></i></span>
-      <h3>Original</h3>
-      <p>El PDF oficial se preserva sin modificaciones y mantiene el enlace a su institución fuente.</p>
-    </article>
-    <article>
-      <span class="library-glyph" aria-hidden="true"><i></i><i></i><i></i></span>
-      <h3>Legible</h3>
-      <p>El Markdown estructurado facilita lectura, búsqueda y reutilización documental.</p>
-    </article>
-    <article>
-      <span class="library-glyph" aria-hidden="true"><i></i><i></i><i></i></span>
-      <h3>Auditable</h3>
-      <p>JSON, SHA256, estados de revisión e historial en Git permiten comprobar el proceso.</p>
-    </article>
-  </div>
-</section>
-
-<section class="library-source">
-  <div>
-    <span class="library-overline">Trazabilidad antes que velocidad</span>
-    <h2>La fuente oficial siempre prevalece.</h2>
-  </div>
-  <p>LEY.DO es un archivo público independiente. Su función es recopilar, organizar, transcribir y versionar documentos legales públicos provenientes de fuentes oficiales dominicanas.</p>
-  <a href="acerca/">Cómo funciona LEY.DO <span aria-hidden="true">→</span></a>
+  <h2>Cómo verificar un documento</h2>
+  <p>Abre la ficha, consulta el PDF original y coteja el texto con la fuente oficial. En los datos del documento puedes revisar su procedencia, su estado de revisión y la huella digital del PDF.</p>
+  <a href="acerca/">Acerca de LEY.DO <span aria-hidden="true">→</span></a>
 </section>
