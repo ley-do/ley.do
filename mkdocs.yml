@@ -30,10 +30,14 @@ theme:
 extra_css:
   - assets/stylesheets/leydo.css
 
+extra_javascript:
+  - assets/javascripts/leydo.js
+
 plugins:
   - search
 
 hooks:
+  - hooks/portada.py
   - hooks/excluir_texto_legal_busqueda.py
 
 markdown_extensions:
