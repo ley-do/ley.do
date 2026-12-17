@@ -5,3 +5,22 @@
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5865760476733050"
      crossorigin="anonymous"></script>
 {% endblock %}
+
+{% block content %}
+  {{ super() }}
+  {% if page and page.is_homepage %}
+    <!-- horizontal101 -->
+    <aside aria-label="Publicidad" style="margin:2rem 0 0; padding-top:.6rem; border-top:1px solid var(--md-default-fg-color--lightest);">
+      <p style="margin:0 0 .35rem; font-size:.7rem; text-align:center; color:var(--md-default-fg-color--light);">Publicidad</p>
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="ca-pub-5865760476733050"
+           data-ad-slot="8214063054"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>
+        (adsbygoogle = window.adsbygoogle || []).push({});
+      </script>
+    </aside>
+  {% endif %}
+{% endblock %}
