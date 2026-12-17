@@ -8,4 +8,6 @@ LEY.DO es un archivo público independiente para organizar documentos legales do
 
 No es una página oficial. No ofrece asesoría legal.
 
+LEY.DO forma parte de [TIC.DO](https://tic.do/).
+
 [Leer descargo completo](descargo.md)
