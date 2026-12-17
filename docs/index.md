@@ -54,11 +54,6 @@
         <small>{{ decretos }} documentos <i>·</i> {{ periodo_decretos }}</small>
       </a>
     </div>
-    <div class="library-pending">
-      <span>En preparación</span>
-      <a href="resoluciones/">Resoluciones</a>
-      <a href="proyectos/">Proyectos</a>
-    </div>
   </nav>
 </section>
 

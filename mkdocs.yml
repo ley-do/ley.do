@@ -1,7 +1,7 @@
 site_name: LEY.DO
 site_description: Archivo público independiente de documentos legales dominicanos.
 copyright: >-
-  LEY.DO es un archivo público independiente. Decretos 2026: inventario de Consultoría Jurídica consultado el 1 de diciembre de 2026; último documento incorporado fechado el 19 de noviembre de 2026 (decreto núm. 829-26). Hay documentos posteriores pendientes de conciliación; este archivo no certifica exhaustividad.
+  LEY.DO es un archivo público independiente y forma parte de <a href="https://tic.do/">TIC.DO</a>. Decretos 2026: inventario de Consultoría Jurídica consultado el 1 de diciembre de 2026; último documento incorporado fechado el 19 de noviembre de 2026 (decreto núm. 829-26). Hay documentos posteriores pendientes de conciliación; este archivo no certifica exhaustividad.
 site_url: https://ley.do
 repo_name: ley-do/ley.do
 repo_url: https://github.com/ley-do/ley.do
@@ -49,6 +49,12 @@ markdown_extensions:
       permalink: true
   - tables
 
+exclude_docs: |
+  /resoluciones/index.md
+  /proyectos/index.md
+  /api/index.md
+  /certificados/index.md
+
 nav:
   - Inicio: index.md
   - Constitución:
@@ -79,14 +85,6 @@ nav:
       - 2018: decretos/2018/index.md
       - 2017: decretos/2017/index.md
       - 2016: decretos/2016/index.md
-  - Resoluciones:
-      - resoluciones/index.md
-  - Proyectos:
-      - proyectos/index.md
-  - API:
-      - api/index.md
-  - Certificados:
-      - certificados/index.md
   - Acerca:
       - acerca/index.md
       - Descargo: acerca/descargo.md
