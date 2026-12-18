@@ -6,15 +6,14 @@
      crossorigin="anonymous"></script>
 {% endblock %}
 
-{% block content %}
-  {{ super() }}
+{% block footer %}
   {% if page and page.is_homepage %}
     <!-- horizontal101 -->
     <aside id="leydo-horizontal101" aria-label="Publicidad" style="text-align:center;">
-      <div hidden style="padding-top:.75rem;">
+      <div hidden style="padding:.4rem 0;">
         <p style="margin:0 0 .2rem; font-size:.7rem; color:var(--md-default-fg-color--light);">Publicidad</p>
         <ins class="adsbygoogle"
-             style="display:inline-block;width:320px;height:50px"
+             style="display:inline-block;width:300px;height:50px"
              data-ad-client="ca-pub-5865760476733050"
              data-ad-slot="8214063054"></ins>
       </div>
@@ -25,7 +24,7 @@
         const unit = placement.firstElementChild;
         let requested = false;
         const fit = () => {
-          unit.hidden = placement.clientWidth < 320;
+          unit.hidden = placement.clientWidth < 300;
           if (unit.hidden || requested) return;
           requested = true;
           (window.adsbygoogle = window.adsbygoogle || []).push({});
@@ -36,4 +35,5 @@
       })();
     </script>
   {% endif %}
+  {{ super() }}
 {% endblock %}
