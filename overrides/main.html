@@ -13,7 +13,7 @@
       <div hidden style="padding:.4rem 0;">
         <p style="margin:0 0 .2rem; font-size:.7rem; color:var(--md-default-fg-color--light);">Publicidad</p>
         <ins class="adsbygoogle"
-             style="display:inline-block;width:300px;height:50px"
+             style="display:inline-block;width:900px;height:75px"
              data-ad-client="ca-pub-5865760476733050"
              data-ad-slot="8214063054"></ins>
       </div>
@@ -24,7 +24,7 @@
         const unit = placement.firstElementChild;
         let requested = false;
         const fit = () => {
-          unit.hidden = placement.clientWidth < 300;
+          unit.hidden = placement.clientWidth < 900;
           if (unit.hidden || requested) return;
           requested = true;
           (window.adsbygoogle = window.adsbygoogle || []).push({});
