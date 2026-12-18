@@ -10,17 +10,30 @@
   {{ super() }}
   {% if page and page.is_homepage %}
     <!-- horizontal101 -->
-    <aside aria-label="Publicidad" style="margin:2rem 0 0; padding-top:.6rem; border-top:1px solid var(--md-default-fg-color--lightest);">
-      <p style="margin:0 0 .35rem; font-size:.7rem; text-align:center; color:var(--md-default-fg-color--light);">Publicidad</p>
-      <ins class="adsbygoogle"
-           style="display:block"
-           data-ad-client="ca-pub-5865760476733050"
-           data-ad-slot="8214063054"
-           data-ad-format="auto"
-           data-full-width-responsive="true"></ins>
-      <script>
-        (adsbygoogle = window.adsbygoogle || []).push({});
-      </script>
+    <aside id="leydo-horizontal101" aria-label="Publicidad" style="text-align:center;">
+      <div hidden style="padding-top:.75rem;">
+        <p style="margin:0 0 .2rem; font-size:.7rem; color:var(--md-default-fg-color--light);">Publicidad</p>
+        <ins class="adsbygoogle"
+             style="display:inline-block;width:728px;height:90px"
+             data-ad-client="ca-pub-5865760476733050"
+             data-ad-slot="8214063054"></ins>
+      </div>
     </aside>
+    <script>
+      (() => {
+        const placement = document.getElementById('leydo-horizontal101');
+        const unit = placement.firstElementChild;
+        let requested = false;
+        const fit = () => {
+          unit.hidden = placement.clientWidth < 728;
+          if (unit.hidden || requested) return;
+          requested = true;
+          (window.adsbygoogle = window.adsbygoogle || []).push({});
+        };
+        fit();
+        if ('ResizeObserver' in window) new ResizeObserver(fit).observe(placement);
+        else window.addEventListener('resize', fit);
+      })();
+    </script>
   {% endif %}
 {% endblock %}
