@@ -43,6 +43,16 @@ def on_files(files, *, config):
 
 
 def on_page_markdown(markdown, *, page, config, files):
+    # La nota editorial no cambia la transcripción ni su huella archivada.
+    if page.file.src_uri == "leyes/2025/ley-074-2025.md":
+        nota = """
+## Versiones y reformas
+Esta ficha conserva el documento original de 2025. Antes de usarlo como texto aplicable, consulte la [edición oficial que incorpora la Ley 44-26](https://www.consultoria.gov.do/api/document/3406136) y la [reforma posterior, Ley 88-26](https://www.consultoria.gov.do/uploads/1793899193920-c383fdaf-5f07-40eb-a07f-3942aa9d644e.pdf).
+
+[Ver la guía de versiones del Código Penal](../../guias/verificar-una-norma.md) · [Ver la guía sobre IA y justicia](../../guias/ia-y-justicia.md)
+
+"""
+        return markdown.replace("\n## Texto\n", "\n" + nota + "## Texto\n", 1)
     if not page.is_homepage:
         return markdown
 

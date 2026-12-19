@@ -55,6 +55,15 @@
       </a>
     </div>
   </nav>
+  <p class="library-scope"><a href="guias/cobertura/">Cobertura y gacetas recientes</a> <span aria-hidden="true">·</span> <a href="guias/#fuentes-oficiales">Buscar en fuentes oficiales</a></p>
+</section>
+
+<section class="library-reading" aria-labelledby="titulo-guias">
+  <header class="library-heading"><h2 id="titulo-guias">Guías de consulta</h2><a href="guias/">Ver las guías <span aria-hidden="true">→</span></a></header>
+  <div class="library-reading-grid">
+    <div><p>Documentos y contexto</p><h3><a href="guias/ia-y-justicia/">Inteligencia artificial y justicia</a></h3><p>La sentencia del TC, la iniciativa del Senado y el decreto de servicios públicos, con enlaces oficiales y sin confundir su alcance.</p></div>
+    <div><p>Verificación de fuentes</p><h3><a href="guias/verificar-una-norma/">¿Es la versión que necesito?</a></h3><p>Distinga texto original, edición consolidada y reformas posteriores. Vea el ejemplo del Código Penal dominicano.</p></div>
+  </div>
 </section>
 
 <section class="library-disclaimer" aria-label="Descargo legal">

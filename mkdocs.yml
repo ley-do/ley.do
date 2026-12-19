@@ -85,6 +85,11 @@ nav:
       - 2018: decretos/2018/index.md
       - 2017: decretos/2017/index.md
       - 2016: decretos/2016/index.md
+  - Guías:
+      - guias/index.md
+      - Cómo verificar una norma: guias/verificar-una-norma.md
+      - IA y justicia: guias/ia-y-justicia.md
+      - Cobertura del catálogo: guias/cobertura.md
   - Acerca:
       - acerca/index.md
       - Descargo: acerca/descargo.md
