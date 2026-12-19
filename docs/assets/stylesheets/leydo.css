@@ -865,3 +865,20 @@ a.leydo-doc:focus {
   color: var(--library-wine, #7c3f3a);
 }
 
+
+/* Guías separadas de las colecciones normativas. */
+.library-scope { margin: .85rem 0 0; font-size: .82rem; color: #414f45; }
+.library-scope a, .library-reading a { text-decoration: underline; text-underline-offset: .17em; }
+.library-scope span { padding-inline: .4em; }
+.library-reading { margin: 0 0 1.65rem; padding-block: 1.35rem; border-top: 1px solid #d8d3c7; }
+.library-reading header { margin-bottom: .75rem; flex-wrap: wrap; }
+.library-reading header a { font-size: .82rem; }
+.library-reading-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+.library-reading-grid > div { padding: 1rem; border: 1px solid #d8d3c7; border-radius: .55rem; }
+.library-reading-grid h3 { margin: .35rem 0; font: 1.24rem/1.25 Georgia, serif; }
+.library-reading-grid p { margin: 0; font-size: .86rem; }
+.library-reading-grid p:first-child { color: #414f45; font-size: .72rem; }
+.library-reading a:focus-visible, .library-scope a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+@media (max-width: 38em) {
+  .library-reading-grid { grid-template-columns: 1fr; }
+}
