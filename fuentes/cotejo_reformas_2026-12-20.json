@@ -1,0 +1,87 @@
+{
+  "consulta": "2026-12-20",
+  "estado_revision": "pendiente_revision",
+  "estado_publicacion": "no_publicado",
+  "alcance": "Conciliación documental de tres leyes ya detectadas en la cola del 18 de diciembre. No es transcripción integral, consolidación ni dictamen sobre vigencia.",
+  "documentos": [
+    {
+      "tipo_documento": "ley",
+      "numero": "43-26",
+      "anio": 2026,
+      "titulo": "Modificación del presupuesto general del Estado para 2026",
+      "fecha_promulgacion": "2026-07-27",
+      "fecha_senado_segun_original": "2026-07-22",
+      "fecha_camara_segun_original": "2026-07-24",
+      "gaceta": "11254",
+      "folio_inicio": 10,
+      "referencia": "ley43",
+      "modifica": [
+        "99-25"
+      ],
+      "control": "Encabezado y promulgación cotejados con copia por ley; el índice de la Gaceta 11254 ubica el inicio en el folio 10."
+    },
+    {
+      "tipo_documento": "ley",
+      "numero": "44-26",
+      "anio": 2026,
+      "titulo": "Reforma de varias disposiciones del Código Penal de 2025",
+      "fecha_promulgacion": "2026-07-27",
+      "fecha_camara_segun_original": "2026-07-20",
+      "fecha_senado_segun_original": "2026-07-22",
+      "gaceta": "11254",
+      "folio_inicio": 25,
+      "referencia": "g11254",
+      "modifica": [
+        "74-25"
+      ],
+      "control": "Índice, artículo 31 y promulgación cotejados en la edición de fe de errata."
+    },
+    {
+      "tipo_documento": "ley",
+      "numero": "88-26",
+      "anio": 2026,
+      "titulo": "Reforma del diferimiento del régimen de responsabilidad penal de las personas jurídicas",
+      "fecha_promulgacion": "2026-11-05",
+      "fecha_camara_segun_original": "2026-11-03",
+      "fecha_senado_segun_original": "2026-11-04",
+      "gaceta": "11268",
+      "fecha_gaceta": "2026-11-17",
+      "folio_inicio": 13,
+      "referencia": "ley88",
+      "modifica": [
+        "44-26"
+      ],
+      "control": "Cotejados encabezado, promulgación y artículos 1, 3 y 4; el artículo 3 sustituye el artículo 31 de la Ley 44-26 y fija un plazo de 18 meses contado desde 2026-11-05 para los artículos 8 a 11 de la Ley 74-25."
+    }
+  ],
+  "ediciones": [
+    {
+      "tipo_documento": "edición consolidada histórica",
+      "numero_norma_base": "74-25",
+      "gaceta": "11257",
+      "fecha_edicion": "2026-08-14",
+      "referencia": "g11257",
+      "integra": [
+        "44-26"
+      ],
+      "anterior_a": [
+        "88-26"
+      ],
+      "control": "Portada y presentación de CJPE comprobadas. No crear otra ley por esta edición ni tratar la nota anterior de diferimiento como texto actualizado."
+    }
+  ],
+  "notas": [
+    {
+      "gaceta": "11254",
+      "fecha_en_portada": "2026-07-29",
+      "fecha_fe_de_errata": "2026-08-05",
+      "control": "La portada de la versión cotejada muestra ambas fechas. Conservar las dos sin usar la fecha de errata como promulgación."
+    }
+  ],
+  "origenes": {
+    "g11254": "https://www.consultoria.gov.do/api/document/3406123",
+    "ley43": "https://www.consultoria.gov.do/api/document/3406081",
+    "g11257": "https://www.consultoria.gov.do/api/document/3406136",
+    "ley88": "https://www.consultoria.gov.do/api/document/3406575"
+  }
+}
