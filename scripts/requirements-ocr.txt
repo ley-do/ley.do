@@ -1,0 +1,2 @@
+# Entorno OCR local, separado del build web.
+PyMuPDF==1.27.2.3
