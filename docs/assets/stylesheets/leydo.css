@@ -387,7 +387,7 @@ body:has(.library-landing) .md-sidebar--secondary,
 .library-landing { padding-bottom: 1.45rem; }
 .library-lead {
   padding: clamp(2rem, 4.6vw, 3.55rem) 0 1.45rem;
-  background: url("../images/portada-biblioteca.svg") right bottom / 37% auto no-repeat;
+  background: url("../images/portada-biblioteca.svg?v=palacio-nacional-1947") right bottom / 37% auto no-repeat;
 }
 .library-overline,
 .library-pending span {
