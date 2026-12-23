@@ -1,39 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 200" fill="none" stroke="#8b6e5c" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" fill="none" stroke="#92745e" stroke-linecap="round" stroke-linejoin="round" stroke-width="1">
+  <title>Palacio Nacional de la República Dominicana, fachada principal</title>
+  <desc>Ilustración vectorial original, basada en la fachada documentada por la Presidencia: cúpula y linterna con óculos, pórtico de columnas pareadas, frontón, escalinata y pabellones laterales.</desc>
+  <!-- Referencias arquitectónicas: https://palacionacional.gob.do/ (Historia.jpg) y https://www.presidencia.gob.do/series/conoce-el-palacio-nacional/fachada. Ilustración editorial independiente, no sello oficial. -->
   <defs>
-    <pattern id="lines" width="4" height="4" patternUnits="userSpaceOnUse">
-      <path d="M0 4 4 0" stroke-width=".6"/>
-    </pattern>
-    <g id="column">
-      <path fill="#faf8f3" d="M0 0h17v3H0zM2 3h13v4H2zM4 7h9l1 50H3zM1 57h15v4H1zM0 61h17v3H0z"/>
-      <path d="M6 9v46m3-46v46m2-46 1 46" stroke-width=".7"/>
-    </g>
+    <pattern id="engraving" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 4 4 0" stroke-width=".42" opacity=".6"/></pattern>
     <g id="window">
-      <path fill="url(#lines)" d="M0 41V9a9 9 0 0 1 18 0v32Z"/>
-      <path d="M-3 42h24v3H-3zM0 10h18M9 1v40m-9-17h18"/>
+      <rect x="-5" y="0" width="10" height="16" rx=".25" fill="#ad9079" fill-opacity=".28"/>
+      <path d="M-7 17H7M-6-1H6M0 1v14m-4-9h8m-4 0v5"/>
+    </g>
+    <g id="balcony"><path d="M-8 0H8M-9 5H9M-7 1v4m3-4v4m4-4v4m4-4v4m3-4v4M-7 6H7" stroke-width=".65"/></g>
+    <g id="bay">
+      <path d="M-11 3H11M-9 1 0-2 9 1M-9 22H9M-8 25H8" stroke-width=".7"/>
+      <use href="#window" transform="translate(0 6) scale(.95)"/>
+      <use href="#balcony" x="0" y="23"/>
+      <use href="#window" transform="translate(0 37) scale(.9 .82)"/>
+      <path d="M-8 52H8M-11 56H11"/>
+      <use href="#window" transform="translate(0 62) scale(.8 .62)"/>
+    </g>
+    <g id="column">
+      <path d="M-5 0H5v2H-5zM-4 3H4v2H-4zM-3.1 5H3.1L3.7 48H-3.7zM-4.4 48H4.4v2H-4.4zM-5 51H5v2H-5z" fill="#faf8f3" stroke-width=".8"/>
+      <path d="M-1.8 7-.9 46m2.7-39-.9 39" stroke-width=".45"/>
+      <path d="M-4.5 2q-2 4 1 4m8-4q2 4-1 4" stroke-width=".65"/>
     </g>
     <g id="wing">
-      <path d="M18 183v-54h142v54M13 129h147v-5H13zM21 124v-14h139M17 110h143v-3H17zm4 9h139M26 110v9m6-9v9m6-9v9m6-9v9m6-9v9m6-9v9m6-9v9m6-9v9m6-9v9m6-9v9m6-9v9m6-9v9m6-9v9m6-9v9m6-9v9m6-9v9m6-9v9m6-9v9m6-9v9m6-9v9m6-9v9"/>
-      <use href="#window" x="29" y="135"/><use href="#window" x="61" y="135"/>
-      <use href="#window" x="93" y="135"/><use href="#window" x="125" y="135"/>
+      <!-- Outer pavilion, two stories of open loggias over a lower level. -->
+      <path d="M19 111H132V193H19z" fill="#faf8f3"/>
+      <path d="M14 111H137v7H14zM19 108H132v3H19zM19 125H132M19 172H132M19 176H132M19 184H132M19 193H132"/>
+      <path d="M25 127H126V146H25zM25 149H126V169H25z" fill="url(#engraving)" stroke-width=".6"/>
+<path d="M27 128h8v17h-8zM27 150h8v17h-8z" fill="#faf8f3" stroke-width=".65"/><path d="M49 128h8v17h-8zM49 150h8v17h-8z" fill="#faf8f3" stroke-width=".65"/><path d="M71 128h8v17h-8zM71 150h8v17h-8z" fill="#faf8f3" stroke-width=".65"/><path d="M93 128h8v17h-8zM93 150h8v17h-8z" fill="#faf8f3" stroke-width=".65"/><path d="M115 128h8v17h-8zM115 150h8v17h-8z" fill="#faf8f3" stroke-width=".65"/><path d="M25.3 126h3.4v44h-3.4z" fill="#faf8f3" stroke-width=".7"/><path d="M47.3 126h3.4v44h-3.4z" fill="#faf8f3" stroke-width=".7"/><path d="M69.3 126h3.4v44h-3.4z" fill="#faf8f3" stroke-width=".7"/><path d="M91.3 126h3.4v44h-3.4z" fill="#faf8f3" stroke-width=".7"/><path d="M113.3 126h3.4v44h-3.4z" fill="#faf8f3" stroke-width=".7"/><path d="M125.3 126h3.4v44h-3.4z" fill="#faf8f3" stroke-width=".7"/><use href="#balcony" transform="translate(37 143) scale(.86 .7)"/><use href="#window" transform="translate(37 179) scale(.68 .6)"/><use href="#balcony" transform="translate(59 143) scale(.86 .7)"/><use href="#window" transform="translate(59 179) scale(.68 .6)"/><use href="#balcony" transform="translate(81 143) scale(.86 .7)"/><use href="#window" transform="translate(81 179) scale(.68 .6)"/><use href="#balcony" transform="translate(103 143) scale(.86 .7)"/><use href="#window" transform="translate(103 179) scale(.68 .6)"/><use href="#balcony" transform="translate(121 143) scale(.86 .7)"/><use href="#window" transform="translate(121 179) scale(.68 .6)"/><path d="M19 118h113M23 123h105M19 173h113M25 190H127"/>
+      <!-- Inner wing, repeated paired windows with balustrades. -->
+      <path d="M132 112H263V191H132Z" fill="#faf8f3"/>
+      <path d="M132 112H263v6H132zM132 121H263M132 126H263M132 170H263M132 174H263M132 187H263M132 191H263" stroke-width=".9"/>
+      <path d="M133 118h130M136 127h124M136 176h124"/>
+<use href="#bay" x="147" y="124"/><use href="#bay" x="169" y="124"/><use href="#bay" x="191" y="124"/><use href="#bay" x="213" y="124"/><use href="#bay" x="235" y="124"/><use href="#bay" x="257" y="124"/><path d="M134 118V191M139 126v44M263 112V191" stroke-width=".8"/>
     </g>
-    <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".35" stop-color="white"/><stop offset=".9" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity=".2"/></linearGradient>
-    <mask id="vignette"><rect width="490" height="200" stroke="none" fill="url(#fade)"/></mask>
   </defs>
-  <g mask="url(#vignette)">
-    <path d="M245 1v18m-11 5v-6l11-6 11 6v6m-25 0h28v3h-28zm8-6v6m12-6v6"/>
-    <path d="M185 76q3-39 49-49h22q46 10 49 49z" fill="url(#lines)"/>
-    <path d="M191 76q3-39 44-49m-34 49q3-39 36-49m-23 49q2-39 26-49m-11 49q2-39 14-49m2 49V27m54 49q-3-39-44-49m34 49q-3-39-36-49m23 49q-2-39-26-49m11 49q-2-39-14-49" stroke-width="1.6"/>
-    <path d="M181 76h128v5H181zm4 5v25h120V81M190 81v24m6-24v24m11-24v24m6-24v24m11-24v24m6-24v24m12-24v24m6-24v24m12-24v24m6-24v24m11-24v24m6-24v24m11-24v24m6-24v24"/>
-    <use href="#wing"/><use href="#wing" transform="translate(490 0) scale(-1 1)"/>
-    <path d="M144 113 245 84l101 29v5H144z" fill="#faf8f3" stroke-width="1.5"/>
-    <path d="m160 113 85-24 85 24zM148 118h194v6H148z" fill="url(#lines)"/>
-    <circle cx="245" cy="103" r="7" fill="#faf8f3"/><circle cx="245" cy="103" r="4"/>
-    <path d="M158 124h174v64H158z" fill="url(#lines)"/>
-    <use href="#window" x="174" y="138"/><use href="#window" x="203" y="138"/>
-    <use href="#window" x="269" y="138"/><use href="#window" x="298" y="138"/>
-    <path d="M231 188v-37a14 14 0 0 1 28 0v37zm3 0v-37a11 11 0 0 1 22 0v37zm0-35h22m-11-13v48" fill="#faf8f3"/>
-    <use href="#column" x="150" y="124"/><use href="#column" x="179" y="124"/><use href="#column" x="208" y="124"/>
-    <use href="#column" x="265" y="124"/><use href="#column" x="294" y="124"/><use href="#column" x="323" y="124"/>
-    <path d="M0 188h490M18 183h132m190 0h132M144 188v4h202v-4m-210 4h218v4H136zm-9 7h236M70 192h55m240 0h50"/>
+  <!-- Wings behind the actual central corps de logis. -->
+  <use href="#wing"/><use href="#wing" transform="translate(640 0) scale(-1 1)"/>
+  <path d="M263 112H377v34H263z" fill="#faf8f3"/><path d="M263 118H377m-114 8H377" stroke-width=".8"/>
+  <!-- Lantern and the palace's distinctive two round windows in the ribbed dome. -->
+  <g transform="translate(0 16) scale(1 .86)">
+  <path d="M320 5v-3M314 14q6-13 12 0zM312 14h16v3h-16zM314 17h12v15h-12zM312 32h16v3h-16z" fill="#faf8f3"/>
+  <path d="M317 18v12m6-12v12"/>
+  <path d="M284 83C286 55 303 34 320 34S354 55 356 83Z" fill="#faf8f3" stroke-width="1.2"/>
+  <path d="M292 82C292 57 304 40 320 34M303 82C303 57 311 39 320 34M320 35V63M337 82C337 57 329 39 320 34M348 82C348 57 336 40 320 34" stroke-width=".68"/>
+  <circle cx="312.8" cy="72" r="4.1" fill="#9f8068" fill-opacity=".45"/><circle cx="327.2" cy="72" r="4.1" fill="#9f8068" fill-opacity=".45"/>
+  <circle cx="312.8" cy="72" r="2.7" stroke-width=".7"/><circle cx="327.2" cy="72" r="2.7" stroke-width=".7"/>
+  <path d="M281 83H359v3h-78zM284 86H356v3h-72zM285 89H355v22h-70z" fill="#faf8f3"/>
+<rect x="286.3" y="92" width="5.4" height="16" fill="#a58873" fill-opacity=".36"/><path d="M289 93v14m-2-8h4m-4 5h4" stroke-width=".45"/><rect x="296.3" y="92" width="5.4" height="16" fill="#a58873" fill-opacity=".36"/><path d="M299 93v14m-2-8h4m-4 5h4" stroke-width=".45"/><rect x="306.3" y="92" width="5.4" height="16" fill="#a58873" fill-opacity=".36"/><path d="M309 93v14m-2-8h4m-4 5h4" stroke-width=".45"/><rect x="317.3" y="92" width="5.4" height="16" fill="#a58873" fill-opacity=".36"/><path d="M320 93v14m-2-8h4m-4 5h4" stroke-width=".45"/><rect x="328.3" y="92" width="5.4" height="16" fill="#a58873" fill-opacity=".36"/><path d="M331 93v14m-2-8h4m-4 5h4" stroke-width=".45"/><rect x="338.3" y="92" width="5.4" height="16" fill="#a58873" fill-opacity=".36"/><path d="M341 93v14m-2-8h4m-4 5h4" stroke-width=".45"/><rect x="348.3" y="92" width="5.4" height="16" fill="#a58873" fill-opacity=".36"/><path d="M351 93v14m-2-8h4m-4 5h4" stroke-width=".45"/><path d="M283.4 90h2.2v20h-2.2z" fill="#faf8f3" stroke-width=".55"/><path d="M292.9 90h2.2v20h-2.2z" fill="#faf8f3" stroke-width=".55"/><path d="M302.9 90h2.2v20h-2.2z" fill="#faf8f3" stroke-width=".55"/><path d="M313.4 90h2.2v20h-2.2z" fill="#faf8f3" stroke-width=".55"/><path d="M324.4 90h2.2v20h-2.2z" fill="#faf8f3" stroke-width=".55"/><path d="M334.9 90h2.2v20h-2.2z" fill="#faf8f3" stroke-width=".55"/><path d="M344.9 90h2.2v20h-2.2z" fill="#faf8f3" stroke-width=".55"/><path d="M354.4 90h2.2v20h-2.2z" fill="#faf8f3" stroke-width=".55"/><path d="M281 111h78v3h-78z" fill="#faf8f3"/>
   </g>
+  <!-- Projecting portico: pediment sculptural field and eight paired columns. -->
+  <path d="M262 134 320 111 378 134v3H262z" fill="#faf8f3" stroke-width="1.3"/>
+  <path d="m267 133 53-19 53 19Z" fill="url(#engraving)" stroke-width=".7"/>
+  <path d="M289 130q4-4 8-2l4-4 5 4 4-8 5 5 5-8 5 8 5-5 4 8 5-4 4 4q4-2 8 2" stroke-width=".65" opacity=".85"/>
+  <path d="M260 137H380v4H260zM262 141H378v5H262zM263 146H377v52H263z" fill="#faf8f3"/>
+  <path d="M265 147H375v50H265z" fill="url(#engraving)" stroke-width=".55" opacity=".65"/>
+  <!-- Four entrance bays with the two upper balconies flanking the axial doors. -->
+  <use href="#window" transform="translate(286 153) scale(1.1 1.05)"/>
+  <use href="#window" transform="translate(354 153) scale(1.1 1.05)"/>
+  <use href="#balcony" x="286" y="170"/><use href="#balcony" x="354" y="170"/>
+<path d="M281.4 198v-17h9.2v17z" fill="#9f8068" fill-opacity=".38"/><path d="M286 182v15" stroke-width=".5"/><path d="M305.4 198v-17h9.2v17z" fill="#9f8068" fill-opacity=".38"/><path d="M310 182v15" stroke-width=".5"/><path d="M325.4 198v-17h9.2v17z" fill="#9f8068" fill-opacity=".38"/><path d="M330 182v15" stroke-width=".5"/><path d="M349.4 198v-17h9.2v17z" fill="#9f8068" fill-opacity=".38"/><path d="M354 182v15" stroke-width=".5"/><use href="#column" x="265" y="145"/><use href="#column" x="274" y="145"/><use href="#column" x="296" y="145"/><use href="#column" x="304" y="145"/><use href="#column" x="336" y="145"/><use href="#column" x="344" y="145"/><use href="#column" x="366" y="145"/><use href="#column" x="375" y="145"/><path d="M262 198H378v2H262z" fill="#faf8f3"/>
+  <!-- Broad central staircase with side cheeks, as seen on the original frontage. -->
+  <path d="M261 200H379L389 220H251Z" fill="#faf8f3" stroke-width=".9"/>
+<path d="M260 202H380" stroke-width=".6"/><path d="M259 204H381" stroke-width=".6"/><path d="M258 206H382" stroke-width=".6"/><path d="M257 208H383" stroke-width=".6"/><path d="M256 210H384" stroke-width=".6"/><path d="M255 212H385" stroke-width=".6"/><path d="M254 214H386" stroke-width=".6"/><path d="M253 216H387" stroke-width=".6"/><path d="M252 218H388" stroke-width=".6"/><path d="M251 220H389" stroke-width=".6"/><path d="M261 200l-10 20h-5l10-22h6m117 2 10 20h5l-10-22h-6" fill="#faf8f3" stroke-width=".8"/>
+  <path d="M12 195H250m140 0H628M6 198H244m152 0H634M10 223H630M38 227H602" stroke-width=".6" opacity=".75"/>
 </svg>
