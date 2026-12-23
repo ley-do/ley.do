@@ -34,28 +34,37 @@
   </section>
   <nav id="colecciones" aria-labelledby="titulo-colecciones">
     <div class="library-heading">
-      <h2 id="titulo-colecciones">Colecciones</h2>
+      <h2 id="titulo-colecciones">Explora las colecciones</h2>
       <span>{{ total }} documentos</span>
     </div>
     <div class="library-catalog">
       <a href="constitucion/">
         <svg width="40" height="40" fill="none" stroke="currentColor" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 10Q13 5 3 7v25q10-2 17 3 7-5 17-3V7Q27 5 20 10v25M8 13q4-1 8 1m-8 5q4-1 8 1m-8 5q4-1 8 1m8-12q4-2 8-1m-8 7q4-2 8-1m-8 7q4-2 8-1"/></svg>
         <span>Constituciones</span>
-        <small>{{ constitucion }} documentos <i>·</i> {{ periodo_constitucion }}</small>
+        <small><strong class="library-count">{{ constitucion }}</strong> <span class="library-range">documentos · {{ periodo_constitucion }}</span></small>
       </a>
       <a href="leyes/">
         <svg width="40" height="40" fill="none" stroke="currentColor" viewBox="0 0 40 40" aria-hidden="true"><path d="M4 11 20 3l16 8v3H4zM7 17v12m4-12v12m7-12v12m4-12v12m7-12v12m4-12v12M5 33h30M2 37h36"/><circle cx="20" cy="9" r="1"/></svg>
         <span>Leyes</span>
-        <small>{{ leyes }} documentos <i>·</i> {{ periodo_leyes }}</small>
+        <small><strong class="library-count">{{ leyes }}</strong> <span class="library-range">documentos · {{ periodo_leyes }}</span></small>
       </a>
       <a href="decretos/">
         <svg width="40" height="40" fill="none" stroke="currentColor" viewBox="0 0 40 40" aria-hidden="true"><path d="M21 35H6V4h27v14M12 11h15m-15 5h15m-15 5h7m-7 5h5M25 30l-2 7 5-2 4 2-1-7"/><circle cx="28" cy="25" r="6"/><circle cx="28" cy="25" r="2.5"/></svg>
         <span>Decretos</span>
-        <small>{{ decretos }} documentos <i>·</i> {{ periodo_decretos }}</small>
+        <small><strong class="library-count">{{ decretos }}</strong> <span class="library-range">documentos · {{ periodo_decretos }}</span></small>
       </a>
     </div>
   </nav>
   <p class="library-scope"><a href="guias/cobertura/">Cobertura y gacetas recientes</a> <span aria-hidden="true">·</span> <a href="guias/#fuentes-oficiales">Buscar en fuentes oficiales</a></p>
+</section>
+
+<section class="library-picks" aria-labelledby="titulo-seleccion">
+  <header class="library-heading"><h2 id="titulo-seleccion">En la colección</h2><span>Selección para comenzar</span></header>
+  <div class="library-picks-grid">
+    <a class="library-pick" href="constitucion/constitucion-2024/"><span class="pick-label">Constitución · 2024</span><strong>Constitución de la República Dominicana</strong><span class="pick-link">Consultar documento →</span></a>
+    <a class="library-pick" href="leyes/2025/ley-047-2025/"><span class="pick-label">Ley 47-25</span><strong>Contrataciones públicas</strong><span class="pick-link">Consultar documento →</span></a>
+    <a class="library-pick" href="leyes/2025/ley-074-2025/"><span class="pick-label">Ley 74-25 · documento original</span><strong>Código Penal y sus reformas</strong><span class="pick-link">Consultar ficha y versiones →</span></a>
+  </div>
 </section>
 
 <section class="library-reading" aria-labelledby="titulo-guias">
@@ -77,3 +86,5 @@
   <p>Abre la ficha, consulta el PDF original y coteja el texto con la fuente oficial. En los datos del documento puedes revisar su procedencia, su estado de revisión y la huella digital del PDF.</p>
   <a href="acerca/">Acerca de LEY.DO <span aria-hidden="true">→</span></a>
 </section>
+
+<p class="library-repo">Proyecto abierto. Consulta el <a href="https://github.com/ley-do/ley.do">repositorio de LEY.DO en GitHub</a> para conocer su estructura y colaborar.</p>
