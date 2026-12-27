@@ -16,6 +16,26 @@ Estado y seguimiento del archivo público, con métricas calculadas en cada comp
 
 [Consultar constituciones](../constitucion/index.md) · [Consultar leyes](../leyes/index.md) · [Consultar decretos](../decretos/index.md)
 
+## Esta semana
+
+**28 de diciembre de 2026 al 3 de enero de 2027** · Revisión semanal el lunes.
+
+| Meta de la semana | Avance al 27/12 |
+| --- | --- |
+| Preparar **1 PR completo**, apto para revisión humana, con nuevas fichas desde las fuentes ya cotejadas. Priorizar las leyes 101-26 y 104-26 si sus paquetes completos son verificables. | **0 de 1 listo** · siguiente lote por preparar. |
+
+**Foco único:** el primer lote de incorporación al catálogo. No abrir otros lotes en paralelo. Se considera *listo para revisar* cuando el original oficial, la transcripción, los metadatos y la ficha están completos, sin identidad duplicada, con sus fuentes y pruebas verificadas. La revisión y aprobación humanas son necesarias para integrar; solo se cuenta como incorporación lo publicado en el catálogo y comprobado en producción.
+
+### Señales de reposición
+
+- **0 lotes completos a la espera de una decisión:** preparar el siguiente lote verificable, si no hay otro en preparación.
+- **1 lote completo listo para revisión humana:** detener la preparación de nuevos lotes. Tras su integración aprobada y verificación en producción, reponer con el siguiente candidato listo.
+- **Fuente bloqueada o publicación oficial nueva:** si no se puede comprobar el original, dejar constancia y elegir otro candidato; si aparece una norma nueva con fuente oficial verificable, darle prioridad en la próxima reposición sin acumular PR.
+
+**Siguientes candidatos a evaluar:** Ley 103-26 y Decreto 882-26, únicamente cuando sus paquetes completos estén disponibles. La auditoría de cobertura y las cinco excepciones de PDF documentadas siguen como prioridades de calidad para las fichas afectadas, no como trabajos paralelos.
+
+[Consultar los PR abiertos](https://github.com/ley-do/ley.do/pulls) · [Consultar la bitácora](logs/index.md)
+
 ## Calidad y trazabilidad
 
 | Indicador | Cantidad |
