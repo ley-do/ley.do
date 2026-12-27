@@ -1003,3 +1003,58 @@ a.leydo-doc:is(:hover, :focus) { background: #fff; border-color: var(--library-w
   .library-catalog a, a.leydo-doc { transition: none; }
   a.leydo-doc:is(:hover,:focus) { transform: none; }
 }
+
+
+/* === Dashboard y Brand Book: componentes operativos de la biblioteca === */
+.leydo-ops-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .65rem;
+  margin: 1rem 0 1.5rem;
+}
+.leydo-ops-card, .leydo-swatch {
+  min-width: 0;
+  display: grid;
+  align-content: start;
+  gap: .3rem;
+  border: 1px solid var(--library-sand);
+  border-top: 2px solid #a57861;
+  border-radius: .22rem;
+  padding: .8rem 1rem;
+  background: #fffdf9;
+  color: var(--library-ink);
+}
+.leydo-ops-card.total { border-top-color: var(--library-wine); }
+.leydo-ops-card span, .leydo-swatch span { font-weight: 700; }
+.leydo-ops-card strong {
+  color: var(--library-wine);
+  font: clamp(1.85rem, 4vw, 2.65rem)/1.15 Georgia, "Times New Roman", serif;
+  font-variant-numeric: tabular-nums;
+}
+.leydo-ops-card small { color: var(--library-olive); font-size: .72rem; }
+.leydo-brandmark {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
+  align-items: center;
+  padding: 1.3rem;
+  margin: 1rem 0 1.5rem;
+  background: var(--library-paper);
+  border: 1px solid var(--library-sand);
+}
+.leydo-brandmark img { width: 4.2rem; height: auto; }
+.leydo-brandmark strong { display: block; font: 2.1rem/1.15 Georgia, serif; color: var(--library-ink); }
+.leydo-brandmark small { display: block; font-size: .75rem; color: var(--library-olive); }
+.leydo-ops-grid.brand-swatches { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.leydo-swatch { padding: .5rem; border-top-width: 1px; }
+.leydo-swatch i { display: block; min-height: 2.5rem; border: 1px solid var(--library-rule); }
+.leydo-swatch code { font-size: .72rem; }
+.leydo-type-sample { border-block: 1px solid var(--library-sand); padding: 1.1rem .5rem; }
+.leydo-type-sample .display { display: block; font: clamp(1.5rem, 5vw, 2.6rem)/1.2 Georgia, "Times New Roman", serif; color: var(--library-ink); }
+.leydo-type-sample span:not(.display) { display: block; font-size: .75rem; color: var(--library-olive); }
+.leydo-type-sample p { margin: .75rem 0; }
+@media (max-width: 520px) {
+  .leydo-ops-grid { grid-template-columns: minmax(0, 1fr); }
+  .leydo-ops-grid.brand-swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .leydo-ops-card { padding: .75rem .85rem; }
+}
