@@ -93,3 +93,7 @@ nav:
   - Acerca:
       - acerca/index.md
       - Descargo: acerca/descargo.md
+  - Dashboard:
+      - dashboard/index.md
+      - Logs: dashboard/logs/index.md
+  - Brand Book: brand-book/index.md
