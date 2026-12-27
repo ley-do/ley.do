@@ -44,6 +44,8 @@ Las constituciones se cuentan por separado. La [guía de cobertura](../guias/cob
 
 Los expedientes de revisión no incrementan el catálogo. Solo una ficha incorporada con su página cuenta como documento del catálogo; las nuevas incorporaciones, correcciones, controles y bloqueos se consignan en la bitácora.
 
+**Rezago identificado al 27/12/2026:** 85 candidatos distintos (18 leyes y 67 decretos), ninguno incorporado en el corte auditado. Es una fotografía editorial fechada, no una métrica automática de pendientes actuales. [Ver el corte de auditoría](logs/2026-12-27.md).
+
 **Próximas prioridades:** integrar lotes verificables con PDF, transcripción, metadatos y ficha; comprobar duplicados por identidad y preservar fuentes y versiones; someter los cambios jurídicos a revisión humana antes de incorporar.
 
 ### Última jornada registrada
