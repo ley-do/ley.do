@@ -5,13 +5,28 @@
 
 Año **2026**. Lista única, de lo más reciente a lo más antiguo dentro del año. Cada ley aparece **una sola vez**.
 
-<div class="leydo-year-summary"><span class="leydo-year-chip"><strong>12</strong> leyes</span></div>
+<div class="leydo-year-summary"><span class="leydo-year-chip"><strong>15</strong> leyes</span></div>
 </div>
 
 !!! warning "Aviso"
     LEY.DO no es una fuente oficial. Verifique cada documento contra su fuente oficial.
 
 <div class="leydo-doclist">
+<a class="leydo-doc" href="ley-101-2026/">
+<span class="leydo-doc-num">101-2026</span>
+<span class="leydo-doc-date">07/12/2026</span>
+<span class="leydo-doc-title">Que modifica el artículo 3 de la Ley núm. 100-25 sobre el límite de emisión de valores de deuda pública para el ejercicio 2026</span>
+</a>
+<a class="leydo-doc" href="ley-098-2026/">
+<span class="leydo-doc-num">098-2026</span>
+<span class="leydo-doc-date">23/11/2026</span>
+<span class="leydo-doc-title">Que declara la Reserva Antropológica Cuevas de Borbón o del Pomier como "Capital Rupestre de la República Dominicana"</span>
+</a>
+<a class="leydo-doc" href="ley-088-2026/">
+<span class="leydo-doc-num">088-2026</span>
+<span class="leydo-doc-date">05/11/2026</span>
+<span class="leydo-doc-title">Orgánica que modifica el artículo 31 de la Ley núm. 44-26, modificatoria del Código Penal de la República Dominicana núm. 74-25</span>
+</a>
 <a class="leydo-doc" href="ley-030-2026/">
 <span class="leydo-doc-num">030-2026</span>
 <span class="leydo-doc-date">18/06/2026</span>

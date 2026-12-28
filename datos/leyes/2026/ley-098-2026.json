@@ -1,0 +1,48 @@
+{
+  "tipo_documento": "ley",
+  "numero": "098",
+  "anio": "2026",
+  "titulo": "Que declara la Reserva Antropológica Cuevas de Borbón o del Pomier como \"Capital Rupestre de la República Dominicana\"",
+  "fecha": "23/11/2026",
+  "fecha_publicacion_gaceta": "03/12/2026",
+  "gaceta_oficial": "11271",
+  "institucion_fuente": "Consultoría Jurídica del Poder Ejecutivo",
+  "url_fuente_oficial": "https://www.consultoria.gov.do/consultas?tab=legislacion",
+  "url_pdf_original": "https://www.consultoria.gov.do/api/document/3406654",
+  "url_documento_oficial": "https://www.consultoria.gov.do/api/document/3406654",
+  "document_id_consultoria": "3406654",
+  "fecha_consulta": "2026-12-28",
+  "ruta_pdf_local": "archivos/leyes/2026/ley-098-2026.pdf",
+  "ruta_markdown": "docs/leyes/2026/ley-098-2026.md",
+  "ruta_json": "datos/leyes/2026/ley-098-2026.json",
+  "sha256_pdf_original": "627adf30cf772d14c2598b41763c7f0d725b53c1539eaec0eab79d907a426fcc",
+  "sha256_markdown": "db3232a4e91d36e9e04c2cb7256d571255a94e6b8c5ec91dac4fd754eebc7ac2",
+  "estado_revision": "pendiente_revision",
+  "estado_publicacion": "normalizado",
+  "estado_extraccion": "extraido_desde_pdf_oficial",
+  "fragmentos_documentos_vecinos_excluidos": [],
+  "fecha_texto_pdf_detectada": "23/11/2026",
+  "estado_fecha_texto_pdf": "detectada",
+  "folios_gaceta": [
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "articulos_externos": 8,
+  "relaciones_documentales": [
+    {
+      "documento": "Ley 202-04",
+      "relacion": "Citada como Ley Sectorial de Áreas Protegidas"
+    },
+    {
+      "documento": "Ley 1-12",
+      "relacion": "Citada como Estrategia Nacional de Desarrollo 2030"
+    }
+  ],
+  "commit_publicacion": "",
+  "notas": "Cinco folios cotejados visualmente; ocho artículos externos. Se preserva la expresión \"Capital Antropológica de la República Dominicana\" en el artículo 4 tal como aparece en el ejemplar, sin corregirla por la denominación del título. No se certifica vigencia.",
+  "fecha_camara_diputados": "03/11/2026",
+  "fecha_senado": "17/06/2026"
+}

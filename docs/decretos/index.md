@@ -5,7 +5,7 @@
 
 Elija un año. Cada año abre una lista única: un encapsulado por decreto.
 
-<div class="leydo-year-summary"><span class="leydo-year-chip"><strong>7058</strong> decretos en LEY.DO</span></div>
+<div class="leydo-year-summary"><span class="leydo-year-chip"><strong>7059</strong> decretos en LEY.DO</span></div>
 </div>
 
 !!! warning "Aviso"
@@ -24,7 +24,7 @@ Elija un año. Cada año abre una lista única: un encapsulado por decreto.
 </a>
 <a class="leydo-doc" href="2024/">
 <span class="leydo-doc-num">2024</span>
-<span class="leydo-doc-date">708</span>
+<span class="leydo-doc-date">709</span>
 <span class="leydo-doc-title">Ver decretos de 2024</span>
 </a>
 <a class="leydo-doc" href="2023/">
