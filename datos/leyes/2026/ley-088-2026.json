@@ -1,0 +1,47 @@
+{
+  "tipo_documento": "ley",
+  "numero": "088",
+  "anio": "2026",
+  "titulo": "Orgánica que modifica el artículo 31 de la Ley núm. 44-26, modificatoria del Código Penal de la República Dominicana núm. 74-25",
+  "fecha": "05/11/2026",
+  "fecha_publicacion_gaceta": "17/11/2026",
+  "gaceta_oficial": "11268",
+  "institucion_fuente": "Consultoría Jurídica del Poder Ejecutivo",
+  "url_fuente_oficial": "https://www.consultoria.gov.do/consultas?tab=legislacion",
+  "url_pdf_original": "https://www.consultoria.gov.do/api/document/3406575",
+  "url_documento_oficial": "https://www.consultoria.gov.do/api/document/3406575",
+  "document_id_consultoria": "3406575",
+  "fecha_consulta": "2026-12-28",
+  "ruta_pdf_local": "archivos/leyes/2026/ley-088-2026.pdf",
+  "ruta_markdown": "docs/leyes/2026/ley-088-2026.md",
+  "ruta_json": "datos/leyes/2026/ley-088-2026.json",
+  "sha256_pdf_original": "1fd1480a7be3d233a898e4e4009d213d980eab231c00ae21706e81e9238f1a63",
+  "sha256_markdown": "2ba2905602d45130b9901ff6b40c7ca046d6f4f756fa6c04a1fd22e7fd4ecaf7",
+  "estado_revision": "pendiente_revision",
+  "estado_publicacion": "normalizado",
+  "estado_extraccion": "extraido_desde_pdf_oficial",
+  "fragmentos_documentos_vecinos_excluidos": [],
+  "fecha_texto_pdf_detectada": "05/11/2026",
+  "estado_fecha_texto_pdf": "detectada",
+  "folios_gaceta": [
+    13,
+    14,
+    15
+  ],
+  "articulos_externos": 4,
+  "relaciones_documentales": [
+    {
+      "documento": "Ley 44-26",
+      "relacion": "Artículo 31 modificado; antecedente pendiente de incorporación"
+    },
+    {
+      "documento": "Ley 74-25",
+      "relacion": "Artículos 8 a 11 citados en el texto sustitutivo",
+      "ruta": "docs/leyes/2025/ley-074-2025.md"
+    }
+  ],
+  "commit_publicacion": "",
+  "notas": "Tres folios cotejados visualmente; cuatro artículos externos y una redacción sustitutiva del artículo 31. El diferimiento citado se refiere a los artículos 8, 9, 10 y 11, no al Código Penal entero. La ficha de la Ley 44-26 sigue pendiente de extracción verificada; no se certifica vigencia.",
+  "fecha_camara_diputados": "03/11/2026",
+  "fecha_senado": "04/11/2026"
+}

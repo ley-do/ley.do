@@ -1,0 +1,47 @@
+{
+  "tipo_documento": "decreto",
+  "numero": "186",
+  "anio": "2024",
+  "titulo": "Que crea la Comisión para el Seguimiento al Plan de Reforma Penitenciaria",
+  "fecha": "05/04/2024",
+  "fecha_publicacion_gaceta": "15/04/2024",
+  "gaceta_oficial": "11146",
+  "institucion_fuente": "Consultoría Jurídica del Poder Ejecutivo",
+  "url_fuente_oficial": "https://www.consultoria.gov.do/consultas?tab=legislacion",
+  "url_pdf_original": "https://www.consultoria.gov.do/api/document/3402059",
+  "url_documento_oficial": "https://www.consultoria.gov.do/api/document/3402059",
+  "document_id_consultoria": "3402059",
+  "fecha_consulta": "2026-12-28",
+  "ruta_pdf_local": "archivos/decretos/2024/decreto-186-2024.pdf",
+  "ruta_markdown": "docs/decretos/2024/decreto-186-2024.md",
+  "ruta_json": "datos/decretos/2024/decreto-186-2024.json",
+  "sha256_pdf_original": "921229a58167afe501356af4014d4b6a220b6d0bf34f33ecb4eab26ec25301c0",
+  "sha256_markdown": "8a99b68191945e74b964cef66a0b0a7c79e37ff6c25c58d917c378144d8c9def",
+  "estado_revision": "pendiente_revision",
+  "estado_publicacion": "normalizado",
+  "estado_extraccion": "extraido_desde_pdf_oficial",
+  "fragmentos_documentos_vecinos_excluidos": [
+    "inicio decreto 187-24"
+  ],
+  "fecha_texto_pdf_detectada": "05/04/2024",
+  "estado_fecha_texto_pdf": "detectada",
+  "folios_gaceta": [
+    5,
+    6,
+    7
+  ],
+  "articulos_externos": 5,
+  "relaciones_documentales": [
+    {
+      "documento": "Decreto 887-26",
+      "relacion": "Artículo 1 dispone derogación; fuente G.O.11274, folios 49–50",
+      "url": "https://consultoria.gov.do/uploads/1797951788009-2db6a605-9330-42a9-a5a7-d307c2b7bf0d.pdf#page=49"
+    }
+  ],
+  "commit_publicacion": "",
+  "notas": "Original individual CJPE de tres páginas (G.O. 11146), con inicio del decreto vecino 187-24 al final. El fragmento vecino se conserva únicamente en el PDF oficial tal como se recibió y se excluye de la transcripción. El Decreto 887-26 dispone su derogación según su artículo 1; su incorporación al catálogo queda pendiente. No se certifica vigencia.",
+  "categoria_inventario_fuente": "decretos",
+  "denominacion_encabezado_pdf": "Dec.",
+  "numero_formal_pdf": "186-24",
+  "numero_registro_fuente": "186-24"
+}

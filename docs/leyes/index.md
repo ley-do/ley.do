@@ -5,7 +5,7 @@
 
 Elija un año. Orden: **del más reciente al más antiguo**. Cada año usa la misma plantilla de encapsulados.
 
-<div class="leydo-year-summary"><span class="leydo-year-chip"><strong>330</strong> leyes en LEY.DO</span></div>
+<div class="leydo-year-summary"><span class="leydo-year-chip"><strong>333</strong> leyes en LEY.DO</span></div>
 </div>
 
 !!! warning "Aviso"
@@ -14,7 +14,7 @@ Elija un año. Orden: **del más reciente al más antiguo**. Cada año usa la mi
 <div class="leydo-doclist">
 <a class="leydo-doc" href="2026/">
 <span class="leydo-doc-num">2026</span>
-<span class="leydo-doc-date">12</span>
+<span class="leydo-doc-date">15</span>
 <span class="leydo-doc-title">Ver leyes de 2026</span>
 </a>
 <a class="leydo-doc" href="2025/">

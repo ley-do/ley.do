@@ -5,7 +5,7 @@
 
 Año **2024**. Lista única: cada decreto aparece **una sola vez**. Pulse una fila para abrir el documento.
 
-<div class="leydo-year-summary"><span class="leydo-year-chip"><strong>708</strong> decretos</span><span class="leydo-year-chip">Actualizado del 02/01/2024 al 31/12/2024</span></div>
+<div class="leydo-year-summary"><span class="leydo-year-chip"><strong>709</strong> decretos</span><span class="leydo-year-chip">Actualizado del 02/01/2024 al 31/12/2024</span></div>
 </div>
 
 !!! warning "Aviso"
@@ -2631,6 +2631,11 @@ Año **2024**. Lista única: cada decreto aparece **una sola vez**. Pulse una fi
 <span class="leydo-doc-num">187-2024</span>
 <span class="leydo-doc-date">08/04/2024</span>
 <span class="leydo-doc-title">Que concede pensiones especiales del Estado de RD$40,000.00 mensuales a 44 personas. G. O. No. 11146 del 15 de abril de 2024</span>
+</a>
+<a class="leydo-doc" href="decreto-186-2024/">
+<span class="leydo-doc-num">186-2024</span>
+<span class="leydo-doc-date">05/04/2024</span>
+<span class="leydo-doc-title">Que crea la Comisión para el Seguimiento al Plan de Reforma Penitenciaria</span>
 </a>
 <a class="leydo-doc" href="decreto-185-2024/">
 <span class="leydo-doc-num">185-2024</span>

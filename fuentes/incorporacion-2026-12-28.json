@@ -1,0 +1,86 @@
+{
+  "fecha": "2026-12-28",
+  "base": "cf5ed1d6d4c85954f1a0653212d683a542ad495e",
+  "alcance": "Paquetes con ficha, PDF original, Markdown y JSON listos para revisión humana. No certifican vigencia. No hay publicación automática.",
+  "documentos": [
+    {
+      "tipo": "ley",
+      "numero": "101-26",
+      "rutas": [
+        "archivos/leyes/2026/ley-101-2026.pdf",
+        "docs/leyes/2026/ley-101-2026.md",
+        "datos/leyes/2026/ley-101-2026.json"
+      ],
+      "id_fuente": "3406681",
+      "sha256_pdf": "cabdc850b53f81ff655fd2d7985b054ef613ff3d9c3a0dd54688a468af28db97",
+      "sha256_markdown": "58df6d446cb2d7ed4502a46ce1797e904927485e5ceec636bb8b74a60a0572b6",
+      "folios": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "articulos": 4,
+      "estado": "pendiente_revision"
+    },
+    {
+      "tipo": "ley",
+      "numero": "98-26",
+      "rutas": [
+        "archivos/leyes/2026/ley-098-2026.pdf",
+        "docs/leyes/2026/ley-098-2026.md",
+        "datos/leyes/2026/ley-098-2026.json"
+      ],
+      "id_fuente": "3406654",
+      "sha256_pdf": "627adf30cf772d14c2598b41763c7f0d725b53c1539eaec0eab79d907a426fcc",
+      "sha256_markdown": "db3232a4e91d36e9e04c2cb7256d571255a94e6b8c5ec91dac4fd754eebc7ac2",
+      "folios": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "articulos": 8,
+      "estado": "pendiente_revision"
+    },
+    {
+      "tipo": "ley",
+      "numero": "88-26",
+      "rutas": [
+        "archivos/leyes/2026/ley-088-2026.pdf",
+        "docs/leyes/2026/ley-088-2026.md",
+        "datos/leyes/2026/ley-088-2026.json"
+      ],
+      "id_fuente": "3406575",
+      "sha256_pdf": "1fd1480a7be3d233a898e4e4009d213d980eab231c00ae21706e81e9238f1a63",
+      "sha256_markdown": "2ba2905602d45130b9901ff6b40c7ca046d6f4f756fa6c04a1fd22e7fd4ecaf7",
+      "folios": [
+        13,
+        14,
+        15
+      ],
+      "articulos": 4,
+      "estado": "pendiente_revision"
+    },
+    {
+      "tipo": "decreto",
+      "numero": "186-24",
+      "rutas": [
+        "archivos/decretos/2024/decreto-186-2024.pdf",
+        "docs/decretos/2024/decreto-186-2024.md",
+        "datos/decretos/2024/decreto-186-2024.json"
+      ],
+      "id_fuente": "3402059",
+      "sha256_pdf": "921229a58167afe501356af4014d4b6a220b6d0bf34f33ecb4eab26ec25301c0",
+      "sha256_markdown": "8a99b68191945e74b964cef66a0b0a7c79e37ff6c25c58d917c378144d8c9def",
+      "folios": [
+        5,
+        6,
+        7
+      ],
+      "articulos": 5,
+      "estado": "pendiente_revision"
+    }
+  ]
+}

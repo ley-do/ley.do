@@ -1,0 +1,48 @@
+{
+  "tipo_documento": "ley",
+  "numero": "101",
+  "anio": "2026",
+  "titulo": "Que modifica el artículo 3 de la Ley núm. 100-25 sobre el límite de emisión de valores de deuda pública para el ejercicio 2026",
+  "fecha": "07/12/2026",
+  "fecha_publicacion_gaceta": "16/12/2026",
+  "gaceta_oficial": "11272",
+  "institucion_fuente": "Consultoría Jurídica del Poder Ejecutivo",
+  "url_fuente_oficial": "https://www.consultoria.gov.do/consultas?tab=legislacion",
+  "url_pdf_original": "https://www.consultoria.gov.do/api/document/3406681",
+  "url_documento_oficial": "https://www.consultoria.gov.do/api/document/3406681",
+  "document_id_consultoria": "3406681",
+  "fecha_consulta": "2026-12-28",
+  "ruta_pdf_local": "archivos/leyes/2026/ley-101-2026.pdf",
+  "ruta_markdown": "docs/leyes/2026/ley-101-2026.md",
+  "ruta_json": "datos/leyes/2026/ley-101-2026.json",
+  "sha256_pdf_original": "cabdc850b53f81ff655fd2d7985b054ef613ff3d9c3a0dd54688a468af28db97",
+  "sha256_markdown": "58df6d446cb2d7ed4502a46ce1797e904927485e5ceec636bb8b74a60a0572b6",
+  "estado_revision": "pendiente_revision",
+  "estado_publicacion": "normalizado",
+  "estado_extraccion": "extraido_desde_pdf_oficial",
+  "fragmentos_documentos_vecinos_excluidos": [],
+  "fecha_texto_pdf_detectada": "07/12/2026",
+  "estado_fecha_texto_pdf": "detectada",
+  "folios_gaceta": [
+    5,
+    6,
+    7,
+    8
+  ],
+  "articulos_externos": 4,
+  "relaciones_documentales": [
+    {
+      "documento": "Ley 100-25",
+      "relacion": "Artículo 3 sustituido por el artículo 3 de esta ley",
+      "ruta": "docs/leyes/2025/ley-100-2025.md"
+    },
+    {
+      "documento": "Leyes 99-25, 43-26 y 99-26",
+      "relacion": "Citadas como antecedentes presupuestarios; no se infiere vigencia"
+    }
+  ],
+  "commit_publicacion": "",
+  "notas": "Cotejo íntegro de los cuatro folios con la Gaceta Oficial 11272, coincidente con el PDF individual recuperado el 28/12/2026. El texto del art. 3 sustituye el art. 3 de la Ley 100-25; no equivale a deuda emitida ni desembolsada. No se certifica vigencia.",
+  "fecha_camara_diputados": "02/12/2026",
+  "fecha_senado": "04/12/2026"
+}
