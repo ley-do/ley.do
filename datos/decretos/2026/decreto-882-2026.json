@@ -1,0 +1,57 @@
+{
+  "tipo_documento": "decreto",
+  "numero": "882",
+  "anio": "2026",
+  "titulo": "Que modifica el artículo 2 del Decreto núm. 82-26, sobre instituciones autorizadas a procedimientos de excepción por situaciones de seguridad nacional",
+  "fecha": "09/12/2026",
+  "fecha_publicacion_gaceta": "22/12/2026",
+  "gaceta_oficial": "11274",
+  "institucion_fuente": "Consultoría Jurídica del Poder Ejecutivo",
+  "url_fuente_oficial": "https://www.consultoria.gov.do/consultas?tab=legislacion",
+  "url_pdf_original": "https://www.consultoria.gov.do/api/document/3406731",
+  "url_documento_oficial": "https://www.consultoria.gov.do/api/document/3406731",
+  "document_id_consultoria": "3406731",
+  "fecha_consulta": "2026-12-29",
+  "ruta_pdf_local": "archivos/decretos/2026/decreto-882-2026.pdf",
+  "ruta_markdown": "docs/decretos/2026/decreto-882-2026.md",
+  "ruta_json": "datos/decretos/2026/decreto-882-2026.json",
+  "sha256_pdf_original": "7576ce40e4e6a7d60d128960c89141eb8ac7355f87641bd0dafec046ba7a307b",
+  "sha256_markdown": "936e7b812768803705410303ec6d6a835a414a1c4ebb0a8ea3d04def4851a3ee",
+  "estado_revision": "pendiente_revision",
+  "estado_publicacion": "normalizado",
+  "estado_extraccion": "extraido_desde_pdf_oficial",
+  "fragmentos_documentos_vecinos_excluidos": [],
+  "fecha_texto_pdf_detectada": "09/12/2026",
+  "estado_fecha_texto_pdf": "detectada",
+  "folios_gaceta": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41
+  ],
+  "articulos_externos": 7,
+  "relaciones_documentales": [
+    {
+      "documento": "Decreto 82-26",
+      "relacion": "Artículo 1 modifica su artículo 2; el artículo 4 limita la autorización de MAPRE"
+    },
+    {
+      "documento": "Ley 47-25",
+      "relacion": "Citada como Ley de Contrataciones Públicas"
+    },
+    {
+      "documento": "Decretos 127-26, 257-26, 380-26, 463-26, 784-26 y 798-26",
+      "relacion": "Antecedentes expresamente citados en el original"
+    }
+  ],
+  "commit_publicacion": "",
+  "notas": "PDF individual oficial idéntico en extracción nativa a los folios 36–41 del ejemplar completo, cotejados visualmente en los expedientes anteriores. Se conserva el texto oficial, incluidos sus plazos particulares. No se infiere una prórroga general ni se resuelve aquí la discrepancia 308/380 del Decreto 463-26. No se certifica vigencia.",
+  "url_gaceta_completa": "https://consultoria.gov.do/uploads/1797951788009-2db6a605-9330-42a9-a5a7-d307c2b7bf0d.pdf",
+  "sha256_pdf_gaceta_completa": "a31d7fa0831f51449d1862ca80770d0cf3c732aff67ce23e8253166bf7857651",
+  "categoria_inventario_fuente": "decretos",
+  "denominacion_encabezado_pdf": "Dec.",
+  "numero_formal_pdf": "882-26",
+  "numero_registro_fuente": "882-26"
+}

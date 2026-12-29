@@ -5,13 +5,18 @@
 
 Año **2026**. Lista única, de lo más reciente a lo más antiguo dentro del año. Cada ley aparece **una sola vez**.
 
-<div class="leydo-year-summary"><span class="leydo-year-chip"><strong>15</strong> leyes</span></div>
+<div class="leydo-year-summary"><span class="leydo-year-chip"><strong>16</strong> leyes</span></div>
 </div>
 
 !!! warning "Aviso"
     LEY.DO no es una fuente oficial. Verifique cada documento contra su fuente oficial.
 
 <div class="leydo-doclist">
+<a class="leydo-doc" href="ley-104-2026/">
+<span class="leydo-doc-num">104-2026</span>
+<span class="leydo-doc-date">15/12/2026</span>
+<span class="leydo-doc-title">Que declara el día 2 de diciembre de cada año como “Día de la Mujer Municipalista”</span>
+</a>
 <a class="leydo-doc" href="ley-101-2026/">
 <span class="leydo-doc-num">101-2026</span>
 <span class="leydo-doc-date">07/12/2026</span>
