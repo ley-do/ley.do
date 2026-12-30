@@ -1,0 +1,48 @@
+{
+  "tipo_documento": "ley",
+  "numero": "104",
+  "anio": "2026",
+  "titulo": "Que declara el día 2 de diciembre de cada año como “Día de la Mujer Municipalista”",
+  "fecha": "15/12/2026",
+  "fecha_publicacion_gaceta": "22/12/2026",
+  "gaceta_oficial": "11274",
+  "institucion_fuente": "Consultoría Jurídica del Poder Ejecutivo",
+  "url_fuente_oficial": "https://www.consultoria.gov.do/consultas?tab=legislacion",
+  "url_pdf_original": "https://www.consultoria.gov.do/api/document/3406726",
+  "url_documento_oficial": "https://www.consultoria.gov.do/api/document/3406726",
+  "document_id_consultoria": "3406726",
+  "fecha_consulta": "2026-12-29",
+  "ruta_pdf_local": "archivos/leyes/2026/ley-104-2026.pdf",
+  "ruta_markdown": "docs/leyes/2026/ley-104-2026.md",
+  "ruta_json": "datos/leyes/2026/ley-104-2026.json",
+  "sha256_pdf_original": "a64fc7caf5d6465de1492fa00268864bdda42c77e1aa9d9e22b9f7b8f2cda860",
+  "sha256_markdown": "d5da2579e39e028f28ba340f9b9bc9c5e515089247825827973f02e3bf27cb1c",
+  "estado_revision": "pendiente_revision",
+  "estado_publicacion": "normalizado",
+  "estado_extraccion": "extraido_desde_pdf_oficial",
+  "fragmentos_documentos_vecinos_excluidos": [],
+  "fecha_texto_pdf_detectada": "15/12/2026",
+  "estado_fecha_texto_pdf": "detectada",
+  "folios_gaceta": [
+    5,
+    6,
+    7
+  ],
+  "articulos_externos": 8,
+  "relaciones_documentales": [
+    {
+      "documento": "Ley 86-99",
+      "relacion": "Citada como norma de creación de la Secretaría de Estado de la Mujer"
+    },
+    {
+      "documento": "Ley 176-07",
+      "relacion": "Citada como Ley del Distrito Nacional y los Municipios"
+    }
+  ],
+  "commit_publicacion": "",
+  "notas": "PDF individual oficial idéntico en extracción nativa a los folios 5–7 del ejemplar completo, cotejados visualmente en los expedientes anteriores. La fecha de promulgación se distingue de la publicación y de la entrada en vigencia. No se certifica vigencia.",
+  "url_gaceta_completa": "https://consultoria.gov.do/uploads/1797951788009-2db6a605-9330-42a9-a5a7-d307c2b7bf0d.pdf",
+  "sha256_pdf_gaceta_completa": "a31d7fa0831f51449d1862ca80770d0cf3c732aff67ce23e8253166bf7857651",
+  "fecha_camara_diputados": "03/06/2026",
+  "fecha_senado": "14/10/2026"
+}

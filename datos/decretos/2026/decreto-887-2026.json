@@ -1,0 +1,51 @@
+{
+  "tipo_documento": "decreto",
+  "numero": "887",
+  "anio": "2026",
+  "titulo": "Que deroga el Decreto núm. 186-24, que creó la Comisión para el Seguimiento al Plan de Reforma Penitenciaria",
+  "fecha": "10/12/2026",
+  "fecha_publicacion_gaceta": "22/12/2026",
+  "gaceta_oficial": "11274",
+  "institucion_fuente": "Consultoría Jurídica del Poder Ejecutivo",
+  "url_fuente_oficial": "https://www.consultoria.gov.do/consultas?tab=legislacion",
+  "url_pdf_original": "https://www.consultoria.gov.do/api/document/3406736",
+  "url_documento_oficial": "https://www.consultoria.gov.do/api/document/3406736",
+  "document_id_consultoria": "3406736",
+  "fecha_consulta": "2026-12-29",
+  "ruta_pdf_local": "archivos/decretos/2026/decreto-887-2026.pdf",
+  "ruta_markdown": "docs/decretos/2026/decreto-887-2026.md",
+  "ruta_json": "datos/decretos/2026/decreto-887-2026.json",
+  "sha256_pdf_original": "bfc186be46680a5a706ea16e6934d38fc1ca318e19b36d5ddd1bbccec14a5db6",
+  "sha256_markdown": "08adf7be3951d852aeca382685e0a2ac1e293f5a06baac0714d3aa21d6dd1b6a",
+  "estado_revision": "pendiente_revision",
+  "estado_publicacion": "normalizado",
+  "estado_extraccion": "extraido_desde_pdf_oficial",
+  "fragmentos_documentos_vecinos_excluidos": [
+    "inicio decreto 888-26"
+  ],
+  "fecha_texto_pdf_detectada": "10/12/2026",
+  "estado_fecha_texto_pdf": "detectada",
+  "folios_gaceta": [
+    49,
+    50
+  ],
+  "articulos_externos": 2,
+  "relaciones_documentales": [
+    {
+      "documento": "Decreto 186-24",
+      "relacion": "Artículo 1 dispone su derogación"
+    },
+    {
+      "documento": "Ley 80-25",
+      "relacion": "Citada como norma de creación del Ministerio de Justicia"
+    }
+  ],
+  "commit_publicacion": "",
+  "notas": "PDF individual oficial idéntico en extracción nativa a los folios 49–50 del ejemplar completo, cotejados visualmente en los expedientes anteriores. Los fragmentos vecinos se conservan en el PDF tal como fue recibido y se excluyen del Markdown. No se confunde la comisión de seguimiento con ONAPREP. No se certifica vigencia.",
+  "url_gaceta_completa": "https://consultoria.gov.do/uploads/1797951788009-2db6a605-9330-42a9-a5a7-d307c2b7bf0d.pdf",
+  "sha256_pdf_gaceta_completa": "a31d7fa0831f51449d1862ca80770d0cf3c732aff67ce23e8253166bf7857651",
+  "categoria_inventario_fuente": "decretos",
+  "denominacion_encabezado_pdf": "Dec.",
+  "numero_formal_pdf": "887-26",
+  "numero_registro_fuente": "887-26"
+}

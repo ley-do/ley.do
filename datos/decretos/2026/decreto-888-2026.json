@@ -1,0 +1,57 @@
+{
+  "tipo_documento": "decreto",
+  "numero": "888",
+  "anio": "2026",
+  "titulo": "Que deroga el Decreto núm. 246-26 y restablece el artículo 1 del Decreto núm. 240-24 relativo a ONAPREP",
+  "fecha": "10/12/2026",
+  "fecha_publicacion_gaceta": "22/12/2026",
+  "gaceta_oficial": "11274",
+  "institucion_fuente": "Consultoría Jurídica del Poder Ejecutivo",
+  "url_fuente_oficial": "https://www.consultoria.gov.do/consultas?tab=legislacion",
+  "url_pdf_original": "https://www.consultoria.gov.do/api/document/3406737",
+  "url_documento_oficial": "https://www.consultoria.gov.do/api/document/3406737",
+  "document_id_consultoria": "3406737",
+  "fecha_consulta": "2026-12-29",
+  "ruta_pdf_local": "archivos/decretos/2026/decreto-888-2026.pdf",
+  "ruta_markdown": "docs/decretos/2026/decreto-888-2026.md",
+  "ruta_json": "datos/decretos/2026/decreto-888-2026.json",
+  "sha256_pdf_original": "7c6114f5fa2df294846a0cf0bc13285b16cf7db164b87275316b86f345fdc720",
+  "sha256_markdown": "08c86bae917ffd0e5ca5d89b361cb2da64091ad5e9b6dd949e8b529776254429",
+  "estado_revision": "pendiente_revision",
+  "estado_publicacion": "normalizado",
+  "estado_extraccion": "extraido_desde_pdf_oficial",
+  "fragmentos_documentos_vecinos_excluidos": [
+    "final decreto 887-26",
+    "inicio decreto 889-26"
+  ],
+  "fecha_texto_pdf_detectada": "10/12/2026",
+  "estado_fecha_texto_pdf": "detectada",
+  "folios_gaceta": [
+    50,
+    51,
+    52
+  ],
+  "articulos_externos": 4,
+  "relaciones_documentales": [
+    {
+      "documento": "Decreto 246-26",
+      "relacion": "Artículo 1 dispone su derogación"
+    },
+    {
+      "documento": "Decreto 240-24",
+      "relacion": "Artículo 2 restablece el texto original de su artículo 1"
+    },
+    {
+      "documento": "Ley 80-25",
+      "relacion": "Citada como Ley Orgánica del Ministerio de Justicia"
+    }
+  ],
+  "commit_publicacion": "",
+  "notas": "PDF individual oficial idéntico en extracción nativa a los folios 50–52 del ejemplar completo, cotejados visualmente en los expedientes anteriores. Los fragmentos vecinos se conservan en el PDF tal como fue recibido y se excluyen del Markdown. El artículo 3 instruye trámites de transición; no se afirma su ejecución ni se infiere reinicio del plazo temporal de ONAPREP. No se certifica vigencia.",
+  "url_gaceta_completa": "https://consultoria.gov.do/uploads/1797951788009-2db6a605-9330-42a9-a5a7-d307c2b7bf0d.pdf",
+  "sha256_pdf_gaceta_completa": "a31d7fa0831f51449d1862ca80770d0cf3c732aff67ce23e8253166bf7857651",
+  "categoria_inventario_fuente": "decretos",
+  "denominacion_encabezado_pdf": "Dec.",
+  "numero_formal_pdf": "888-26",
+  "numero_registro_fuente": "888-26"
+}

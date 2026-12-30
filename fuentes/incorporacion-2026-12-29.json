@@ -1,0 +1,85 @@
+{
+  "fecha": "2026-12-29",
+  "base": "de34b815955abe50ba329ff8657e7bc22f0b3c77",
+  "alcance": "Cuatro paquetes completos para revisión humana; PDF individual cotejado contra G.O. 11274; no certifican vigencia.",
+  "documentos": [
+    {
+      "tipo": "ley",
+      "numero": "104-26",
+      "rutas": [
+        "archivos/leyes/2026/ley-104-2026.pdf",
+        "docs/leyes/2026/ley-104-2026.md",
+        "datos/leyes/2026/ley-104-2026.json"
+      ],
+      "id_fuente": "3406726",
+      "sha256_pdf": "a64fc7caf5d6465de1492fa00268864bdda42c77e1aa9d9e22b9f7b8f2cda860",
+      "sha256_markdown": "d5da2579e39e028f28ba340f9b9bc9c5e515089247825827973f02e3bf27cb1c",
+      "folios": [
+        5,
+        6,
+        7
+      ],
+      "articulos": 8,
+      "estado": "pendiente_revision"
+    },
+    {
+      "tipo": "decreto",
+      "numero": "882-26",
+      "rutas": [
+        "archivos/decretos/2026/decreto-882-2026.pdf",
+        "docs/decretos/2026/decreto-882-2026.md",
+        "datos/decretos/2026/decreto-882-2026.json"
+      ],
+      "id_fuente": "3406731",
+      "sha256_pdf": "7576ce40e4e6a7d60d128960c89141eb8ac7355f87641bd0dafec046ba7a307b",
+      "sha256_markdown": "936e7b812768803705410303ec6d6a835a414a1c4ebb0a8ea3d04def4851a3ee",
+      "folios": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "articulos": 7,
+      "estado": "pendiente_revision"
+    },
+    {
+      "tipo": "decreto",
+      "numero": "887-26",
+      "rutas": [
+        "archivos/decretos/2026/decreto-887-2026.pdf",
+        "docs/decretos/2026/decreto-887-2026.md",
+        "datos/decretos/2026/decreto-887-2026.json"
+      ],
+      "id_fuente": "3406736",
+      "sha256_pdf": "bfc186be46680a5a706ea16e6934d38fc1ca318e19b36d5ddd1bbccec14a5db6",
+      "sha256_markdown": "08adf7be3951d852aeca382685e0a2ac1e293f5a06baac0714d3aa21d6dd1b6a",
+      "folios": [
+        49,
+        50
+      ],
+      "articulos": 2,
+      "estado": "pendiente_revision"
+    },
+    {
+      "tipo": "decreto",
+      "numero": "888-26",
+      "rutas": [
+        "archivos/decretos/2026/decreto-888-2026.pdf",
+        "docs/decretos/2026/decreto-888-2026.md",
+        "datos/decretos/2026/decreto-888-2026.json"
+      ],
+      "id_fuente": "3406737",
+      "sha256_pdf": "7c6114f5fa2df294846a0cf0bc13285b16cf7db164b87275316b86f345fdc720",
+      "sha256_markdown": "08c86bae917ffd0e5ca5d89b361cb2da64091ad5e9b6dd949e8b529776254429",
+      "folios": [
+        50,
+        51,
+        52
+      ],
+      "articulos": 4,
+      "estado": "pendiente_revision"
+    }
+  ]
+}
