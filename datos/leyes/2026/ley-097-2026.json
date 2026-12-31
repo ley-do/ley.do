@@ -1,0 +1,61 @@
+{
+  "tipo_documento": "ley",
+  "numero": "97",
+  "anio": "2026",
+  "titulo": "De Prevención y Prohibición de Mercancías Producidas Mediante Trabajo Forzoso",
+  "fecha": "23/11/2026",
+  "fecha_publicacion_gaceta": "03/12/2026",
+  "gaceta_oficial": "11271",
+  "institucion_fuente": "Consultoría Jurídica del Poder Ejecutivo",
+  "url_fuente_oficial": "https://www.consultoria.gov.do/consultas?tab=legislacion",
+  "url_pdf_original": "https://www.consultoria.gov.do/api/document/3406653",
+  "url_documento_oficial": "https://www.consultoria.gov.do/api/document/3406653",
+  "document_id_consultoria": "3406653",
+  "fecha_consulta": "2026-12-31",
+  "ruta_pdf_local": "archivos/leyes/2026/ley-097-2026.pdf",
+  "ruta_markdown": "docs/leyes/2026/ley-097-2026.md",
+  "ruta_json": "datos/leyes/2026/ley-097-2026.json",
+  "sha256_pdf_original": "fbc51510507026129aedc1f861ff98b2876568ed3f4625a04cb95e6a99e037dc",
+  "sha256_markdown": "7ec0d6e5761d8c44cfc0feb7780f21809ea5e423ed4319160c798eb13d5df813",
+  "estado_revision": "pendiente_revision",
+  "estado_publicacion": "normalizado",
+  "estado_extraccion": "extraido_desde_pdf_oficial",
+  "fragmentos_documentos_vecinos_excluidos": [],
+  "fecha_texto_pdf_detectada": "23/11/2026",
+  "estado_fecha_texto_pdf": "detectada",
+  "folios_gaceta": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "articulos_externos": 26,
+  "relaciones_documentales": [
+    {
+      "documento": "Decreto 502-26",
+      "relacion": "Derogación expresa a la entrada en vigor, sin perjuicio del artículo 23, según artículo 25."
+    },
+    {
+      "documento": "Ley 168-21",
+      "relacion": "Citada como fundamento de las potestades aduaneras."
+    }
+  ],
+  "commit_publicacion": "",
+  "notas": "PDF individual oficial con todos los folios de esta ley. Extracción nativa cotejada página por página entre dos motores independientes (igualdad exacta salvo espacios); inspección visual de la secuencia completa. No se certifica vigencia. La fecha de promulgación no equivale a la de publicación ni necesariamente a la de entrada en vigor.",
+  "fecha_camara_diputados": "19/11/2026",
+  "fecha_senado": "22/09/2026"
+}
