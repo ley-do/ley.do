@@ -5,7 +5,7 @@
 
 Año **2026**. Lista única, de lo más reciente a lo más antiguo dentro del año. Cada ley aparece **una sola vez**.
 
-<div class="leydo-year-summary"><span class="leydo-year-chip"><strong>16</strong> leyes</span></div>
+<div class="leydo-year-summary"><span class="leydo-year-chip"><strong>18</strong> leyes</span></div>
 </div>
 
 !!! warning "Aviso"
@@ -27,10 +27,20 @@ Año **2026**. Lista única, de lo más reciente a lo más antiguo dentro del a�
 <span class="leydo-doc-date">23/11/2026</span>
 <span class="leydo-doc-title">Que declara la Reserva Antropológica Cuevas de Borbón o del Pomier como "Capital Rupestre de la República Dominicana"</span>
 </a>
+<a class="leydo-doc" href="ley-097-2026/">
+<span class="leydo-doc-num">097-2026</span>
+<span class="leydo-doc-date">23/11/2026</span>
+<span class="leydo-doc-title">De Prevención y Prohibición de Mercancías Producidas Mediante Trabajo Forzoso</span>
+</a>
 <a class="leydo-doc" href="ley-088-2026/">
 <span class="leydo-doc-num">088-2026</span>
 <span class="leydo-doc-date">05/11/2026</span>
 <span class="leydo-doc-title">Orgánica que modifica el artículo 31 de la Ley núm. 44-26, modificatoria del Código Penal de la República Dominicana núm. 74-25</span>
+</a>
+<a class="leydo-doc" href="ley-087-2026/">
+<span class="leydo-doc-num">087-2026</span>
+<span class="leydo-doc-date">05/11/2026</span>
+<span class="leydo-doc-title">Orgánica que modifica los artículos 4, 5, 12, 14 y adiciona un artículo 12.1 a la Ley núm. 339-22, de uso de medios digitales en el Poder Judicial</span>
 </a>
 <a class="leydo-doc" href="ley-030-2026/">
 <span class="leydo-doc-num">030-2026</span>

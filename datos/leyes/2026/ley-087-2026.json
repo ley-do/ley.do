@@ -1,0 +1,47 @@
+{
+  "tipo_documento": "ley",
+  "numero": "87",
+  "anio": "2026",
+  "titulo": "Orgánica que modifica los artículos 4, 5, 12, 14 y adiciona un artículo 12.1 a la Ley núm. 339-22, de uso de medios digitales en el Poder Judicial",
+  "fecha": "05/11/2026",
+  "fecha_publicacion_gaceta": "17/11/2026",
+  "gaceta_oficial": "11268",
+  "institucion_fuente": "Consultoría Jurídica del Poder Ejecutivo",
+  "url_fuente_oficial": "https://www.consultoria.gov.do/consultas?tab=legislacion",
+  "url_pdf_original": "https://www.consultoria.gov.do/api/document/3406574",
+  "url_documento_oficial": "https://www.consultoria.gov.do/api/document/3406574",
+  "document_id_consultoria": "3406574",
+  "fecha_consulta": "2026-12-31",
+  "ruta_pdf_local": "archivos/leyes/2026/ley-087-2026.pdf",
+  "ruta_markdown": "docs/leyes/2026/ley-087-2026.md",
+  "ruta_json": "datos/leyes/2026/ley-087-2026.json",
+  "sha256_pdf_original": "8c21a473411729b654a364788e9f08bce83d622f6ac36b7c3fa8afeef3830dd0",
+  "sha256_markdown": "4545414c3f938bf4d0a705d16ac9c68d1f6867b18313a747f4ee2aeb08d038da",
+  "estado_revision": "pendiente_revision",
+  "estado_publicacion": "normalizado",
+  "estado_extraccion": "extraido_desde_pdf_oficial",
+  "fragmentos_documentos_vecinos_excluidos": [],
+  "fecha_texto_pdf_detectada": "05/11/2026",
+  "estado_fecha_texto_pdf": "detectada",
+  "folios_gaceta": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "articulos_externos": 8,
+  "relaciones_documentales": [
+    {
+      "documento": "Ley 339-22",
+      "relacion": "Modifica los artículos 4, 5, 12 y 14 y adiciona el artículo 12.1, conforme a sus artículos 3–7."
+    }
+  ],
+  "commit_publicacion": "",
+  "notas": "PDF individual oficial con todos los folios de esta ley. Extracción nativa cotejada página por página entre dos motores independientes (igualdad exacta salvo espacios); inspección visual de la secuencia completa. No se certifica vigencia. La fecha de promulgación no equivale a la de publicación ni necesariamente a la de entrada en vigor.",
+  "fecha_camara_diputados": "07/10/2026",
+  "fecha_senado": "21/10/2026"
+}
