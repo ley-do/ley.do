@@ -1,0 +1,52 @@
+{
+  "tipo_documento": "decreto",
+  "numero": "900",
+  "anio": "2026",
+  "titulo": "Que concede el beneficio de la incorporación a varias asociaciones cooperativas",
+  "fecha": "16/12/2026",
+  "fecha_publicacion_gaceta": "30/12/2026",
+  "gaceta_oficial": "11275",
+  "institucion_fuente": "Consultoría Jurídica del Poder Ejecutivo",
+  "url_fuente_oficial": "https://www.consultoria.gov.do/consultas?tab=legislacion",
+  "url_pdf_original": "https://www.consultoria.gov.do/api/document/3406756",
+  "url_documento_oficial": "https://www.consultoria.gov.do/api/document/3406756",
+  "document_id_consultoria": "3406756",
+  "fecha_consulta": "2027-01-01",
+  "ruta_pdf_local": "archivos/decretos/2026/decreto-900-2026.pdf",
+  "ruta_markdown": "docs/decretos/2026/decreto-900-2026.md",
+  "ruta_json": "datos/decretos/2026/decreto-900-2026.json",
+  "sha256_pdf_original": "71e0594ad15783d1a44e7fd1682a6406a626d3bcfd1d8618ee23f431ca0829bf",
+  "sha256_markdown": "65fc775871f9ac062e8b348bb89afac4b4dc4bc0f83614ec784c714413833131",
+  "estado_revision": "pendiente_revision",
+  "estado_publicacion": "normalizado",
+  "estado_extraccion": "extraido_desde_pdf_oficial",
+  "fragmentos_documentos_vecinos_excluidos": [
+    "inicio del Decreto 901-26 en el folio 79"
+  ],
+  "fecha_texto_pdf_detectada": "16/12/2026",
+  "estado_fecha_texto_pdf": "detectada",
+  "folios_gaceta": [
+    77,
+    78,
+    79
+  ],
+  "articulos_externos": 8,
+  "relaciones_documentales": [
+    {
+      "documento": "Ley 127 de 1964",
+      "relacion": "Citada como Ley sobre Asociaciones Cooperativas."
+    },
+    {
+      "documento": "Ley 155-17",
+      "relacion": "Citada como antecedente de la normativa sobre lavado de activos."
+    }
+  ],
+  "commit_publicacion": "",
+  "notas": "PDF individual oficial íntegro, con igualdad de texto nativo por folio frente a la G.O. completa y entre PyMuPDF y Poppler (salvo espacios); todas las páginas inspeccionadas visualmente. Se conservan en el PDF original los fragmentos vecinos, excluidos únicamente del Markdown. Los artículos 1–7 conceden el beneficio a siete asociaciones cooperativas. No se acredita la ejecución del decreto. No se certifica vigencia ni se confunde la fecha del acto con la fecha de publicación.",
+  "url_gaceta_completa": "https://consultoria.gov.do/uploads/1798585575545-5ff664fe-29ca-4969-8770-dbaa388d3bcd.pdf",
+  "sha256_pdf_gaceta_completa": "2ad44a657a51890765af250d846dc067877863ae1b2a5786db70aa58954f25d1",
+  "categoria_inventario_fuente": "decretos",
+  "denominacion_encabezado_pdf": "Dec.",
+  "numero_formal_pdf": "900-26",
+  "numero_registro_fuente": "900-26"
+}

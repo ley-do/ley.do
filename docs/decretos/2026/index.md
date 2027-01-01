@@ -5,7 +5,7 @@
 
 Año **2026**. Lista única: cada decreto aparece **una sola vez**. Pulse una fila para abrir el documento.
 
-<div class="leydo-year-summary"><span class="leydo-year-chip"><strong>832</strong> decretos</span><span class="leydo-year-chip">Último documento fechado: 10/12/2026</span></div>
+<div class="leydo-year-summary"><span class="leydo-year-chip"><strong>833</strong> decretos</span><span class="leydo-year-chip">Último documento fechado: 16/12/2026</span></div>
 </div>
 
 !!! warning "Aviso"
@@ -13,11 +13,16 @@ Año **2026**. Lista única: cada decreto aparece **una sola vez**. Pulse una fi
 
 ## Notas editoriales
 
-- Inventario de Consultoría Jurídica consultado el 01/12/2026: paquetes normalizados hasta el decreto 829-26, fechado el 19/11/2026. La transcripción permanece pendiente de revisión humana. Se añaden los decretos 882-26, 887-26 y 888-26 de G.O. 11274 en un lote posterior. Este listado no certifica exhaustividad.
+- Inventario de Consultoría Jurídica consultado el 01/12/2026: paquetes normalizados hasta el decreto 829-26, fechado el 19/11/2026. La transcripción permanece pendiente de revisión humana. Se añaden los decretos 882-26, 887-26 y 888-26 de G.O. 11274 en un lote posterior. Se añade el decreto 900-26 de G.O. 11275. Este listado no certifica exhaustividad.
 - La página oficial de Presidencia rotula [840-36](https://presidencia.gob.do/decretos/840-36), pero el PDF enlazado contiene la línea formal «NÚMERO: 840-26». **No forma parte de los paquetes de LEY.DO** hasta conciliar esa discrepancia; véase `fuentes/decretos_2026_pendientes_posteriores_829.json`. No se infieren los números intermedios.
 - El <a href="decreto-787-2026/">decreto 787-26</a> tiene un anexo escaneado de 48 páginas **en el PDF canónico de Consultoría** (páginas físicas 14–61), aún no transcrito en Markdown. La [rendición oficial de Presidencia](https://presidencia.gob.do/decretos/787-26) también lo contiene. La diferencia de rendiciones y ambos hashes constan en `fuentes/decretos_2026_rendiciones_oficiales_775_787.json`.
 
 <div class="leydo-doclist">
+<a class="leydo-doc" href="decreto-900-2026/">
+<span class="leydo-doc-num">900-2026</span>
+<span class="leydo-doc-date">16/12/2026</span>
+<span class="leydo-doc-title">Que concede el beneficio de la incorporación a varias asociaciones cooperativas</span>
+</a>
 <a class="leydo-doc" href="decreto-888-2026/">
 <span class="leydo-doc-num">888-2026</span>
 <span class="leydo-doc-date">10/12/2026</span>

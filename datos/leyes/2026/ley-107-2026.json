@@ -1,0 +1,57 @@
+{
+  "tipo_documento": "ley",
+  "numero": "107",
+  "anio": "2026",
+  "titulo": "Que declara patrimonio cultural inmaterial de la nación dominicana la tradición de la muñeca sin rostro de El Higüerito, municipio Moca, provincia Espaillat",
+  "fecha": "17/12/2026",
+  "fecha_publicacion_gaceta": "30/12/2026",
+  "gaceta_oficial": "11275",
+  "institucion_fuente": "Consultoría Jurídica del Poder Ejecutivo",
+  "url_fuente_oficial": "https://www.consultoria.gov.do/consultas?tab=legislacion",
+  "url_pdf_original": "https://www.consultoria.gov.do/api/document/3406750",
+  "url_documento_oficial": "https://www.consultoria.gov.do/api/document/3406750",
+  "document_id_consultoria": "3406750",
+  "fecha_consulta": "2027-01-01",
+  "ruta_pdf_local": "archivos/leyes/2026/ley-107-2026.pdf",
+  "ruta_markdown": "docs/leyes/2026/ley-107-2026.md",
+  "ruta_json": "datos/leyes/2026/ley-107-2026.json",
+  "sha256_pdf_original": "74a677cfb89b3d6203b368e20b9e8da72acaab160440360d257fc7a807838f9a",
+  "sha256_markdown": "d5e53a87ed91f4d873003d98a79366424525a365cc1bec82e7cff29c95fceee7",
+  "estado_revision": "pendiente_revision",
+  "estado_publicacion": "normalizado",
+  "estado_extraccion": "extraido_desde_pdf_oficial",
+  "fragmentos_documentos_vecinos_excluidos": [],
+  "fecha_texto_pdf_detectada": "17/12/2026",
+  "estado_fecha_texto_pdf": "detectada",
+  "folios_gaceta": [
+    19,
+    20,
+    21,
+    22
+  ],
+  "articulos_externos": 8,
+  "relaciones_documentales": [
+    {
+      "documento": "Resolución 309-06",
+      "relacion": "Citada como aprobación de la Convención para la Salvaguardia del Patrimonio Cultural Inmaterial."
+    },
+    {
+      "documento": "Ley 318 de 1968",
+      "relacion": "Citada como Ley sobre Patrimonio Cultural de la Nación."
+    },
+    {
+      "documento": "Ley 41-00",
+      "relacion": "Citada en el considerando noveno y en los vistos."
+    }
+  ],
+  "commit_publicacion": "",
+  "notas": "PDF individual oficial íntegro, con igualdad de texto nativo por folio frente a la G.O. completa y entre PyMuPDF y Poppler (salvo espacios); todas las páginas inspeccionadas visualmente. El original menciona fechas distintas para la Ley 41-00 (23 de junio en el considerando noveno y 28 de junio en el visto); se conservan ambas sin resolver la discrepancia. No se certifica vigencia ni se confunde la fecha del acto con la fecha de publicación.",
+  "url_gaceta_completa": "https://consultoria.gov.do/uploads/1798585575545-5ff664fe-29ca-4969-8770-dbaa388d3bcd.pdf",
+  "sha256_pdf_gaceta_completa": "2ad44a657a51890765af250d846dc067877863ae1b2a5786db70aa58954f25d1",
+  "categoria_inventario_fuente": "leyes",
+  "denominacion_encabezado_pdf": "Ley",
+  "numero_formal_pdf": "107-26",
+  "numero_registro_fuente": "107-26",
+  "fecha_camara_diputados": "15/12/2026",
+  "fecha_senado": "12/06/2026"
+}
