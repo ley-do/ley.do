@@ -5,13 +5,33 @@
 
 Año **2026**. Lista única, de lo más reciente a lo más antiguo dentro del año. Cada ley aparece **una sola vez**.
 
-<div class="leydo-year-summary"><span class="leydo-year-chip"><strong>18</strong> leyes</span></div>
+<div class="leydo-year-summary"><span class="leydo-year-chip"><strong>22</strong> leyes</span></div>
 </div>
 
 !!! warning "Aviso"
     LEY.DO no es una fuente oficial. Verifique cada documento contra su fuente oficial.
 
 <div class="leydo-doclist">
+<a class="leydo-doc" href="ley-109-2026/">
+<span class="leydo-doc-num">109-2026</span>
+<span class="leydo-doc-date">17/12/2026</span>
+<span class="leydo-doc-title">Que designa con el nombre de Hermanos Isa al Complejo Deportivo del municipio San José de Ocoa, en la provincia San José de Ocoa</span>
+</a>
+<a class="leydo-doc" href="ley-107-2026/">
+<span class="leydo-doc-num">107-2026</span>
+<span class="leydo-doc-date">17/12/2026</span>
+<span class="leydo-doc-title">Que declara patrimonio cultural inmaterial de la nación dominicana la tradición de la muñeca sin rostro de El Higüerito, municipio Moca, provincia Espaillat</span>
+</a>
+<a class="leydo-doc" href="ley-106-2026/">
+<span class="leydo-doc-num">106-2026</span>
+<span class="leydo-doc-date">17/12/2026</span>
+<span class="leydo-doc-title">Que autoriza al Poder Ejecutivo, a través del Ministerio de Hacienda y Economía, a emitir y colocar valores de deuda pública para el ejercicio presupuestario del año 2027, hasta RD$464,126,040,736.00 o su equivalente en moneda extranjera</span>
+</a>
+<a class="leydo-doc" href="ley-105-2026/">
+<span class="leydo-doc-num">105-2026</span>
+<span class="leydo-doc-date">16/12/2026</span>
+<span class="leydo-doc-title">Que designa con el nombre “Dra. Enilda Reyes Pérez” el Palacio de Justicia del Distrito Judicial de la provincia San Pedro de Macorís</span>
+</a>
 <a class="leydo-doc" href="ley-104-2026/">
 <span class="leydo-doc-num">104-2026</span>
 <span class="leydo-doc-date">15/12/2026</span>

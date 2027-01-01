@@ -1,0 +1,119 @@
+{
+  "fecha": "2027-01-01",
+  "base": "91d03fbfb5907fea13ca50d33eb7025a7d5277fe",
+  "alcance": "Cuatro leyes y un decreto, PDF individual oficial, transcripción cotejada y metadata para revisión humana. No certifican vigencia.",
+  "gaceta": {
+    "numero": "11275",
+    "fecha_publicacion": "2026-12-30",
+    "url": "https://consultoria.gov.do/uploads/1798585575545-5ff664fe-29ca-4969-8770-dbaa388d3bcd.pdf",
+    "sha256": "2ad44a657a51890765af250d846dc067877863ae1b2a5786db70aa58954f25d1",
+    "paginas": 160
+  },
+  "documentos": [
+    {
+      "tipo": "ley",
+      "numero": "105-26",
+      "rutas": [
+        "archivos/leyes/2026/ley-105-2026.pdf",
+        "docs/leyes/2026/ley-105-2026.md",
+        "datos/leyes/2026/ley-105-2026.json"
+      ],
+      "id_fuente": "3406748",
+      "sha256_pdf": "704fbc4c3540b1660b94ffd821718e0258abedea306660be6205fff7484ff3f5",
+      "sha256_markdown": "a0c3c20565f5c3a7aaaf50fef7876b6883ece8cab0de343ef3ea40f586dceb13",
+      "folios": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "articulos": 7,
+      "estado": "pendiente_revision"
+    },
+    {
+      "tipo": "ley",
+      "numero": "106-26",
+      "rutas": [
+        "archivos/leyes/2026/ley-106-2026.pdf",
+        "docs/leyes/2026/ley-106-2026.md",
+        "datos/leyes/2026/ley-106-2026.json"
+      ],
+      "id_fuente": "3406749",
+      "sha256_pdf": "a4d222adfed14b2df1f5f4628c8de3590366053c5b9c40d0a64d580954dfaa46",
+      "sha256_markdown": "e7bc6bcf5a32d11d067ec1133bd1a81ac7472bae6512649a888b23aa8f3f9197",
+      "folios": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "articulos": 13,
+      "estado": "pendiente_revision"
+    },
+    {
+      "tipo": "ley",
+      "numero": "107-26",
+      "rutas": [
+        "archivos/leyes/2026/ley-107-2026.pdf",
+        "docs/leyes/2026/ley-107-2026.md",
+        "datos/leyes/2026/ley-107-2026.json"
+      ],
+      "id_fuente": "3406750",
+      "sha256_pdf": "74a677cfb89b3d6203b368e20b9e8da72acaab160440360d257fc7a807838f9a",
+      "sha256_markdown": "d5e53a87ed91f4d873003d98a79366424525a365cc1bec82e7cff29c95fceee7",
+      "folios": [
+        19,
+        20,
+        21,
+        22
+      ],
+      "articulos": 8,
+      "estado": "pendiente_revision"
+    },
+    {
+      "tipo": "ley",
+      "numero": "109-26",
+      "rutas": [
+        "archivos/leyes/2026/ley-109-2026.pdf",
+        "docs/leyes/2026/ley-109-2026.md",
+        "datos/leyes/2026/ley-109-2026.json"
+      ],
+      "id_fuente": "3406752",
+      "sha256_pdf": "0b9b3b372a0023a26dda8ed55c96ec4e82ea32d8db9a2becf19f66f023a2d052",
+      "sha256_markdown": "72430161d2ecbe1f4d9e5e0350490571d1bc39da9e98a9b5e096be10eac7fc7b",
+      "folios": [
+        66,
+        67,
+        68
+      ],
+      "articulos": 7,
+      "estado": "pendiente_revision"
+    },
+    {
+      "tipo": "decreto",
+      "numero": "900-26",
+      "rutas": [
+        "archivos/decretos/2026/decreto-900-2026.pdf",
+        "docs/decretos/2026/decreto-900-2026.md",
+        "datos/decretos/2026/decreto-900-2026.json"
+      ],
+      "id_fuente": "3406756",
+      "sha256_pdf": "71e0594ad15783d1a44e7fd1682a6406a626d3bcfd1d8618ee23f431ca0829bf",
+      "sha256_markdown": "65fc775871f9ac062e8b348bb89afac4b4dc4bc0f83614ec784c714413833131",
+      "folios": [
+        77,
+        78,
+        79
+      ],
+      "articulos": 8,
+      "estado": "pendiente_revision"
+    }
+  ]
+}

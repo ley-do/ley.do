@@ -1,0 +1,66 @@
+{
+  "tipo_documento": "ley",
+  "numero": "106",
+  "anio": "2026",
+  "titulo": "Que autoriza al Poder Ejecutivo, a través del Ministerio de Hacienda y Economía, a emitir y colocar valores de deuda pública para el ejercicio presupuestario del año 2027, hasta RD$464,126,040,736.00 o su equivalente en moneda extranjera",
+  "fecha": "17/12/2026",
+  "fecha_publicacion_gaceta": "30/12/2026",
+  "gaceta_oficial": "11275",
+  "institucion_fuente": "Consultoría Jurídica del Poder Ejecutivo",
+  "url_fuente_oficial": "https://www.consultoria.gov.do/consultas?tab=legislacion",
+  "url_pdf_original": "https://www.consultoria.gov.do/api/document/3406749",
+  "url_documento_oficial": "https://www.consultoria.gov.do/api/document/3406749",
+  "document_id_consultoria": "3406749",
+  "fecha_consulta": "2027-01-01",
+  "ruta_pdf_local": "archivos/leyes/2026/ley-106-2026.pdf",
+  "ruta_markdown": "docs/leyes/2026/ley-106-2026.md",
+  "ruta_json": "datos/leyes/2026/ley-106-2026.json",
+  "sha256_pdf_original": "a4d222adfed14b2df1f5f4628c8de3590366053c5b9c40d0a64d580954dfaa46",
+  "sha256_markdown": "e7bc6bcf5a32d11d067ec1133bd1a81ac7472bae6512649a888b23aa8f3f9197",
+  "estado_revision": "pendiente_revision",
+  "estado_publicacion": "normalizado",
+  "estado_extraccion": "extraido_desde_pdf_oficial",
+  "fragmentos_documentos_vecinos_excluidos": [
+    "final de la Ley 105-26 en el folio 8"
+  ],
+  "fecha_texto_pdf_detectada": "17/12/2026",
+  "estado_fecha_texto_pdf": "detectada",
+  "folios_gaceta": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "articulos_externos": 13,
+  "relaciones_documentales": [
+    {
+      "documento": "Ley 103-26",
+      "relacion": "Citada como Ley de Presupuesto General del Estado para 2027; artículo 10, párrafo VIII remite al artículo 68."
+    },
+    {
+      "documento": "Ley 47-25",
+      "relacion": "Artículo 6, párrafo III, delimita la exclusión de las operaciones de crédito público y distingue las contrataciones de bienes, obras y servicios financiadas con sus recursos."
+    },
+    {
+      "documento": "Ley 6-06",
+      "relacion": "Citada como Ley de Crédito Público."
+    }
+  ],
+  "commit_publicacion": "",
+  "notas": "PDF individual oficial íntegro, con igualdad de texto nativo por folio frente a la G.O. completa y entre PyMuPDF y Poppler (salvo espacios); todas las páginas inspeccionadas visualmente. Se conservan en el PDF original los fragmentos vecinos, excluidos únicamente del Markdown. Artículo 3 autoriza un monto máximo; no constituye evidencia de colocación o desembolso. No se certifica vigencia ni se confunde la fecha del acto con la fecha de publicación.",
+  "url_gaceta_completa": "https://consultoria.gov.do/uploads/1798585575545-5ff664fe-29ca-4969-8770-dbaa388d3bcd.pdf",
+  "sha256_pdf_gaceta_completa": "2ad44a657a51890765af250d846dc067877863ae1b2a5786db70aa58954f25d1",
+  "categoria_inventario_fuente": "leyes",
+  "denominacion_encabezado_pdf": "Ley",
+  "numero_formal_pdf": "106-26",
+  "numero_registro_fuente": "106-26",
+  "fecha_camara_diputados": "15/12/2026",
+  "fecha_senado": "16/12/2026"
+}

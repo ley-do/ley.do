@@ -1,0 +1,52 @@
+{
+  "tipo_documento": "ley",
+  "numero": "109",
+  "anio": "2026",
+  "titulo": "Que designa con el nombre de Hermanos Isa al Complejo Deportivo del municipio San José de Ocoa, en la provincia San José de Ocoa",
+  "fecha": "17/12/2026",
+  "fecha_publicacion_gaceta": "30/12/2026",
+  "gaceta_oficial": "11275",
+  "institucion_fuente": "Consultoría Jurídica del Poder Ejecutivo",
+  "url_fuente_oficial": "https://www.consultoria.gov.do/consultas?tab=legislacion",
+  "url_pdf_original": "https://www.consultoria.gov.do/api/document/3406752",
+  "url_documento_oficial": "https://www.consultoria.gov.do/api/document/3406752",
+  "document_id_consultoria": "3406752",
+  "fecha_consulta": "2027-01-01",
+  "ruta_pdf_local": "archivos/leyes/2026/ley-109-2026.pdf",
+  "ruta_markdown": "docs/leyes/2026/ley-109-2026.md",
+  "ruta_json": "datos/leyes/2026/ley-109-2026.json",
+  "sha256_pdf_original": "0b9b3b372a0023a26dda8ed55c96ec4e82ea32d8db9a2becf19f66f023a2d052",
+  "sha256_markdown": "72430161d2ecbe1f4d9e5e0350490571d1bc39da9e98a9b5e096be10eac7fc7b",
+  "estado_revision": "pendiente_revision",
+  "estado_publicacion": "normalizado",
+  "estado_extraccion": "extraido_desde_pdf_oficial",
+  "fragmentos_documentos_vecinos_excluidos": [],
+  "fecha_texto_pdf_detectada": "17/12/2026",
+  "estado_fecha_texto_pdf": "detectada",
+  "folios_gaceta": [
+    66,
+    67,
+    68
+  ],
+  "articulos_externos": 7,
+  "relaciones_documentales": [
+    {
+      "documento": "Ley 2439 de 1950 y Ley 49 de 1966",
+      "relacion": "Citadas como antecedentes de la asignación de nombres."
+    },
+    {
+      "documento": "Ley 356-05",
+      "relacion": "Citada como Ley General de Deportes."
+    }
+  ],
+  "commit_publicacion": "",
+  "notas": "PDF individual oficial íntegro, con igualdad de texto nativo por folio frente a la G.O. completa y entre PyMuPDF y Poppler (salvo espacios); todas las páginas inspeccionadas visualmente. No se certifica vigencia ni se confunde la fecha del acto con la fecha de publicación.",
+  "url_gaceta_completa": "https://consultoria.gov.do/uploads/1798585575545-5ff664fe-29ca-4969-8770-dbaa388d3bcd.pdf",
+  "sha256_pdf_gaceta_completa": "2ad44a657a51890765af250d846dc067877863ae1b2a5786db70aa58954f25d1",
+  "categoria_inventario_fuente": "leyes",
+  "denominacion_encabezado_pdf": "Ley",
+  "numero_formal_pdf": "109-26",
+  "numero_registro_fuente": "109-26",
+  "fecha_camara_diputados": "15/12/2026",
+  "fecha_senado": "18/05/2026"
+}
