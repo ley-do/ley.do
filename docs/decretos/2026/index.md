@@ -5,7 +5,7 @@
 
 Año **2026**. Lista única: cada decreto aparece **una sola vez**. Pulse una fila para abrir el documento.
 
-<div class="leydo-year-summary"><span class="leydo-year-chip"><strong>833</strong> decretos</span><span class="leydo-year-chip">Último documento fechado: 16/12/2026</span></div>
+<div class="leydo-year-summary"><span class="leydo-year-chip"><strong>839</strong> decretos</span><span class="leydo-year-chip">Último documento fechado: 17/12/2026</span></div>
 </div>
 
 !!! warning "Aviso"
@@ -13,15 +13,45 @@ Año **2026**. Lista única: cada decreto aparece **una sola vez**. Pulse una fi
 
 ## Notas editoriales
 
-- Inventario de Consultoría Jurídica consultado el 01/12/2026: paquetes normalizados hasta el decreto 829-26, fechado el 19/11/2026. La transcripción permanece pendiente de revisión humana. Se añaden los decretos 882-26, 887-26 y 888-26 de G.O. 11274 en un lote posterior. Se añade el decreto 900-26 de G.O. 11275. Este listado no certifica exhaustividad.
+- Inventario de Consultoría Jurídica consultado el 01/12/2026: paquetes normalizados hasta el decreto 829-26, fechado el 19/11/2026. La transcripción permanece pendiente de revisión humana. Se añaden los decretos 882-26, 887-26 y 888-26 de G.O. 11274 en un lote posterior. Se añaden los decretos 897-26, 900-26, 902-26, 906-26, 908-26, 914-26 y 915-26 de G.O. 11275. Este listado no certifica exhaustividad.
 - La página oficial de Presidencia rotula [840-36](https://presidencia.gob.do/decretos/840-36), pero el PDF enlazado contiene la línea formal «NÚMERO: 840-26». **No forma parte de los paquetes de LEY.DO** hasta conciliar esa discrepancia; véase `fuentes/decretos_2026_pendientes_posteriores_829.json`. No se infieren los números intermedios.
 - El <a href="decreto-787-2026/">decreto 787-26</a> tiene un anexo escaneado de 48 páginas **en el PDF canónico de Consultoría** (páginas físicas 14–61), aún no transcrito en Markdown. La [rendición oficial de Presidencia](https://presidencia.gob.do/decretos/787-26) también lo contiene. La diferencia de rendiciones y ambos hashes constan en `fuentes/decretos_2026_rendiciones_oficiales_775_787.json`.
 
 <div class="leydo-doclist">
+<a class="leydo-doc" href="decreto-915-2026/">
+<span class="leydo-doc-num">915-2026</span>
+<span class="leydo-doc-date">17/12/2026</span>
+<span class="leydo-doc-title">Que revoca el Decreto 570-12 y restablece la dirección del Área Internacional de Libre Comercio y de Servicios de Montecristi a la Corporación Portuaria del Atlántico, S.A.</span>
+</a>
+<a class="leydo-doc" href="decreto-914-2026/">
+<span class="leydo-doc-num">914-2026</span>
+<span class="leydo-doc-date">17/12/2026</span>
+<span class="leydo-doc-title">Que modifica el artículo 9 del Decreto 884-26 y designa a Mairene Arleti Matos Pérez vicecónsul en Curazao</span>
+</a>
+<a class="leydo-doc" href="decreto-908-2026/">
+<span class="leydo-doc-num">908-2026</span>
+<span class="leydo-doc-date">17/12/2026</span>
+<span class="leydo-doc-title">Que designa a José Miguel Santos Sánchez asesor del Ministerio de Agricultura y deroga el artículo 6 del Decreto 609-21</span>
+</a>
+<a class="leydo-doc" href="decreto-906-2026/">
+<span class="leydo-doc-num">906-2026</span>
+<span class="leydo-doc-date">17/12/2026</span>
+<span class="leydo-doc-title">Que ratifica a Francisco Alberto Torres Díaz como superintendente de Pensiones por cuatro años</span>
+</a>
+<a class="leydo-doc" href="decreto-902-2026/">
+<span class="leydo-doc-num">902-2026</span>
+<span class="leydo-doc-date">16/12/2026</span>
+<span class="leydo-doc-title">Que designa a Kamill Georgina Pérez Suero vicecónsul en Atlanta y deroga el artículo 22 del Decreto 143-25</span>
+</a>
 <a class="leydo-doc" href="decreto-900-2026/">
 <span class="leydo-doc-num">900-2026</span>
 <span class="leydo-doc-date">16/12/2026</span>
 <span class="leydo-doc-title">Que concede el beneficio de la incorporación a varias asociaciones cooperativas</span>
+</a>
+<a class="leydo-doc" href="decreto-897-2026/">
+<span class="leydo-doc-num">897-2026</span>
+<span class="leydo-doc-date">16/12/2026</span>
+<span class="leydo-doc-title">Que concede incorporación y personalidad jurídica a la Cámara General de Comercio de Fujian en la República Dominicana</span>
 </a>
 <a class="leydo-doc" href="decreto-888-2026/">
 <span class="leydo-doc-num">888-2026</span>

@@ -1,0 +1,87 @@
+{
+  "tipo_documento": "decreto",
+  "numero": "915",
+  "anio": "2026",
+  "titulo": "Que revoca el Decreto 570-12 y restablece la dirección del Área Internacional de Libre Comercio y de Servicios de Montecristi a la Corporación Portuaria del Atlántico, S.A.",
+  "fecha": "17/12/2026",
+  "fecha_publicacion_gaceta": "30/12/2026",
+  "gaceta_oficial": "11275",
+  "institucion_fuente": "Consultoría Jurídica del Poder Ejecutivo",
+  "url_fuente_oficial": "https://www.consultoria.gov.do/consultas?tab=legislacion",
+  "url_pdf_original": "https://www.consultoria.gov.do/api/document/3406771",
+  "url_documento_oficial": "https://www.consultoria.gov.do/api/document/3406771",
+  "document_id_consultoria": "3406771",
+  "fecha_consulta": "2027-01-02",
+  "ruta_pdf_local": "archivos/decretos/2026/decreto-915-2026.pdf",
+  "ruta_markdown": "docs/decretos/2026/decreto-915-2026.md",
+  "ruta_json": "datos/decretos/2026/decreto-915-2026.json",
+  "sha256_pdf_original": "c37879ec4ad6a62e748f51c53d20fc930696264f9736396c905f60ff93183573",
+  "sha256_markdown": "1929121e9183ffe350b6d3e5a37d72b2422127aaa1d0be8e7191b7ea8e693c38",
+  "estado_revision": "pendiente_revision",
+  "estado_publicacion": "normalizado",
+  "estado_extraccion": "extraido_desde_pdf_oficial",
+  "fragmentos_documentos_vecinos_excluidos": [
+    "final del Decreto 914-26 en el folio 154"
+  ],
+  "fecha_texto_pdf_detectada": "17/12/2026",
+  "estado_fecha_texto_pdf": "detectada",
+  "folios_gaceta": [
+    154,
+    155,
+    156,
+    157,
+    158,
+    159
+  ],
+  "articulos_externos": 4,
+  "relaciones_documentales": [
+    {
+      "documento": "Ley 70 de 1970",
+      "relacion": "Citada sobre Autoridad Portuaria Dominicana."
+    },
+    {
+      "documento": "Ley 4315 de 1955",
+      "relacion": "Citada sobre zonas francas."
+    },
+    {
+      "documento": "Ley 8-90",
+      "relacion": "Citada sobre zonas francas."
+    },
+    {
+      "documento": "Ley 247-12",
+      "relacion": "Citada sobre Administración Pública."
+    },
+    {
+      "documento": "Ley 107-13",
+      "relacion": "Citada sobre procedimiento administrativo."
+    },
+    {
+      "documento": "Decreto 667-04",
+      "relacion": "Citado como fundamento del área de libre comercio, con sus modificaciones."
+    },
+    {
+      "documento": "Decretos 555-10 y 605-11",
+      "relacion": "Citados como antecedentes y modificaciones del Decreto 667-04."
+    },
+    {
+      "documento": "Decretos 161-12 y 162-12",
+      "relacion": "Citados como antecedentes de terrenos."
+    },
+    {
+      "documento": "Decreto 570-12",
+      "relacion": "Revocado íntegramente por el artículo 1."
+    },
+    {
+      "documento": "Contrato de Concesión 77-2011",
+      "relacion": "Citado como antecedente; los artículos 2 y 3 disponen formalizar contratos, no acreditan su suscripción."
+    }
+  ],
+  "commit_publicacion": "",
+  "notas": "PDF individual oficial íntegro. Cotejo de texto nativo de todos sus folios con la G.O. completa y Poppler en modo layout, igualdad salvo espacios; inspección visual de todas las páginas. Se excluyen únicamente del Markdown los fragmentos de actos vecinos. No acredita ejecución ni vigencia del acto. Se conserva la grafía y puntuación de origen, incluida la referencia a «662-04» en un considerando, distinta de «667-04» en otros pasajes. El texto no acredita suscripción posterior de contratos.",
+  "url_gaceta_completa": "https://consultoria.gov.do/uploads/1798585575545-5ff664fe-29ca-4969-8770-dbaa388d3bcd.pdf",
+  "sha256_pdf_gaceta_completa": "2ad44a657a51890765af250d846dc067877863ae1b2a5786db70aa58954f25d1",
+  "categoria_inventario_fuente": "decretos",
+  "denominacion_encabezado_pdf": "Dec.",
+  "numero_formal_pdf": "915-26",
+  "numero_registro_fuente": "915-26"
+}

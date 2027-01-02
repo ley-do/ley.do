@@ -1,0 +1,55 @@
+{
+  "tipo_documento": "decreto",
+  "numero": "914",
+  "anio": "2026",
+  "titulo": "Que modifica el artículo 9 del Decreto 884-26 y designa a Mairene Arleti Matos Pérez vicecónsul en Curazao",
+  "fecha": "17/12/2026",
+  "fecha_publicacion_gaceta": "30/12/2026",
+  "gaceta_oficial": "11275",
+  "institucion_fuente": "Consultoría Jurídica del Poder Ejecutivo",
+  "url_fuente_oficial": "https://www.consultoria.gov.do/consultas?tab=legislacion",
+  "url_pdf_original": "https://www.consultoria.gov.do/api/document/3406770",
+  "url_documento_oficial": "https://www.consultoria.gov.do/api/document/3406770",
+  "document_id_consultoria": "3406770",
+  "fecha_consulta": "2027-01-02",
+  "ruta_pdf_local": "archivos/decretos/2026/decreto-914-2026.pdf",
+  "ruta_markdown": "docs/decretos/2026/decreto-914-2026.md",
+  "ruta_json": "datos/decretos/2026/decreto-914-2026.json",
+  "sha256_pdf_original": "75e05aac1cafff819e307406ef133dbca6f4dd94325c04d908ab74dcfc2a0bca",
+  "sha256_markdown": "3efdab4b4dbd2711cc120e6051e445ad92bc1d3830051ece557871a0b23fa460",
+  "estado_revision": "pendiente_revision",
+  "estado_publicacion": "normalizado",
+  "estado_extraccion": "extraido_desde_pdf_oficial",
+  "fragmentos_documentos_vecinos_excluidos": [
+    "inicio del Decreto 915-26 en el folio 154"
+  ],
+  "fecha_texto_pdf_detectada": "17/12/2026",
+  "estado_fecha_texto_pdf": "detectada",
+  "folios_gaceta": [
+    153,
+    154
+  ],
+  "articulos_externos": 2,
+  "relaciones_documentales": [
+    {
+      "documento": "Ley 107-13",
+      "relacion": "Citada sobre procedimiento administrativo."
+    },
+    {
+      "documento": "Ley 630-16",
+      "relacion": "Citada sobre Relaciones Exteriores."
+    },
+    {
+      "documento": "Decreto 884-26",
+      "relacion": "Modificado su artículo 9 por el artículo 1; el artículo 9 reproducido entre comillas pertenece al texto sustituido."
+    }
+  ],
+  "commit_publicacion": "",
+  "notas": "PDF individual oficial íntegro. Cotejo de texto nativo de todos sus folios con la G.O. completa y Poppler en modo layout, igualdad salvo espacios; inspección visual de todas las páginas. Se excluyen únicamente del Markdown los fragmentos de actos vecinos. No acredita ejecución ni vigencia del acto. El artículo 9 entre comillas corresponde al texto sustituido, no a un artículo externo del Decreto 914-26.",
+  "url_gaceta_completa": "https://consultoria.gov.do/uploads/1798585575545-5ff664fe-29ca-4969-8770-dbaa388d3bcd.pdf",
+  "sha256_pdf_gaceta_completa": "2ad44a657a51890765af250d846dc067877863ae1b2a5786db70aa58954f25d1",
+  "categoria_inventario_fuente": "decretos",
+  "denominacion_encabezado_pdf": "Dec.",
+  "numero_formal_pdf": "914-26",
+  "numero_registro_fuente": "914-26"
+}
