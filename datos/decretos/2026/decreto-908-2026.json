@@ -1,0 +1,55 @@
+{
+  "tipo_documento": "decreto",
+  "numero": "908",
+  "anio": "2026",
+  "titulo": "Que designa a José Miguel Santos Sánchez asesor del Ministerio de Agricultura y deroga el artículo 6 del Decreto 609-21",
+  "fecha": "17/12/2026",
+  "fecha_publicacion_gaceta": "30/12/2026",
+  "gaceta_oficial": "11275",
+  "institucion_fuente": "Consultoría Jurídica del Poder Ejecutivo",
+  "url_fuente_oficial": "https://www.consultoria.gov.do/consultas?tab=legislacion",
+  "url_pdf_original": "https://www.consultoria.gov.do/api/document/3406764",
+  "url_documento_oficial": "https://www.consultoria.gov.do/api/document/3406764",
+  "document_id_consultoria": "3406764",
+  "fecha_consulta": "2027-01-02",
+  "ruta_pdf_local": "archivos/decretos/2026/decreto-908-2026.pdf",
+  "ruta_markdown": "docs/decretos/2026/decreto-908-2026.md",
+  "ruta_json": "datos/decretos/2026/decreto-908-2026.json",
+  "sha256_pdf_original": "365ccef3f140fca47bf212705eb2edd377a0a37b41da25d8316e374b19cd46b0",
+  "sha256_markdown": "51010f5dc600ecf0b48687a6ff08d953b7f76bc12d78666037f1af23e47253c7",
+  "estado_revision": "pendiente_revision",
+  "estado_publicacion": "normalizado",
+  "estado_extraccion": "extraido_desde_pdf_oficial",
+  "fragmentos_documentos_vecinos_excluidos": [
+    "final del Decreto 907-26 en el folio 120"
+  ],
+  "fecha_texto_pdf_detectada": "17/12/2026",
+  "estado_fecha_texto_pdf": "detectada",
+  "folios_gaceta": [
+    120,
+    121
+  ],
+  "articulos_externos": 3,
+  "relaciones_documentales": [
+    {
+      "documento": "Ley 41-08",
+      "relacion": "Citada sobre Función Pública."
+    },
+    {
+      "documento": "Ley 247-12",
+      "relacion": "Citada sobre Administración Pública."
+    },
+    {
+      "documento": "Decreto 609-21",
+      "relacion": "Derogado su artículo 6 por el artículo 1."
+    }
+  ],
+  "commit_publicacion": "",
+  "notas": "PDF individual oficial íntegro. Cotejo de texto nativo de todos sus folios con la G.O. completa y Poppler en modo layout, igualdad salvo espacios; inspección visual de todas las páginas. Se excluyen únicamente del Markdown los fragmentos de actos vecinos. No acredita ejecución ni vigencia del acto.",
+  "url_gaceta_completa": "https://consultoria.gov.do/uploads/1798585575545-5ff664fe-29ca-4969-8770-dbaa388d3bcd.pdf",
+  "sha256_pdf_gaceta_completa": "2ad44a657a51890765af250d846dc067877863ae1b2a5786db70aa58954f25d1",
+  "categoria_inventario_fuente": "decretos",
+  "denominacion_encabezado_pdf": "Dec.",
+  "numero_formal_pdf": "908-26",
+  "numero_registro_fuente": "908-26"
+}
